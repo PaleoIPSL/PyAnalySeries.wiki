@@ -43,6 +43,11 @@ This project is distributed under the **CeCILL v2.1** license.
 ### Sampling
 ### Interpolation
 
+## Import
+### Series
+### Pointers
+
 ## Basic series
 
-### Worksheet
+## Evolution
+
