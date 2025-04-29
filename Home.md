@@ -27,6 +27,15 @@ This project is distributed under the **CeCILL v2.1** license.
 
 # Design and Interface
 
+The application can be launched from a command line or via a shortcut.
+The window that appears is organized as follows :
+
+![mainWindow](https://github.com/user-attachments/assets/134aaa5d-e105-489b-840e-b51c9ef9b1b9)
+
+It features the menus File, Edit, Processing, Basic Series, Help, and About.
+
+
+
 ## Display
 ### Single
 ### Stacked
