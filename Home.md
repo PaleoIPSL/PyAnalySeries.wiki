@@ -27,19 +27,27 @@ This project is distributed under the **CeCILL v2.1** license.
 
 # Design and Interface
 
-The application can be launched from a command line or via a shortcut.
+The application can be launched from a command line or via a shortcut (see installation procedure)  
 The window that appears is organized as follows :
 
 ![mainWindow](https://github.com/user-attachments/assets/134aaa5d-e105-489b-840e-b51c9ef9b1b9)
 
-It features the menus File, Edit, Processing, Basic Series, Help, and About.
+It features the menus File, Edit, Processing, Basic Series, Help, and About.  
+
+## Menu Edit / Cut - Copy - Paste
 
 
+## Menu Edit / Display Single - Display Together - Display Stacked
 
-## Display
+Each row represents a series, a filter, a sampling, or an interpolation.
+Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes.
+
 ### Single
-### Stacked
+
 ### Together
+
+### Stacked
+
 
 ## Worksheet
 ### Organize
