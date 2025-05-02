@@ -38,12 +38,30 @@ It features the menus File, Edit, Processing, Basic Series, Help, and About.
 These standard menus are available to manage the copying or moving of items between different worksheets.  
 Within a single worksheet, you can also reorganize an item by dragging it with the right mouse button held down.
 
+| Action        | Windows/Linux Shortcut | macOS Shortcut         |
+|---------------|------------------------|------------------------|
+| Copy          | Ctrl + C               | ⌘ (Cmd) + C            |
+| Paste         | Ctrl + V               | ⌘ (Cmd) + V            |
+| Cut           | Ctrl + X               | ⌘ (Cmd) + X            |
+
 ## Menu Edit / Display Single - Display Together - Display Stacked
 
 Each row represents a series, a filter, a sampling, or an interpolation.
 Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes. Simply type Ctrl+D to get a Display. Press 'q' to close the window.
 
+The interactions available through the Display commands, and more generally in plots, include:
+
+| Interaction           | Area             | Action / Shortcut       |
+|-----------------------|------------------|--------------------------|
+| Zoom                  | Axes & Plot      | Mouse scroll (up/down)  |
+| Pan                   | Axes & Plot      | Click + drag            |
+| Reset view (auto range) | Axes & Plot   | Press **a**             |
+
 ### Single
+
+| Action         | Windows/Linux Shortcut | macOS Shortcut         |
+|----------------|------------------------|------------------------|
+| Display Single | Ctrl + D               | ⌘ (Cmd) + D            |
 
 The window appears like this:    
 <img src="https://github.com/user-attachments/assets/1b90a5d7-5166-41de-a610-38469b38c6f7" width=800 />
@@ -51,6 +69,10 @@ The window appears like this:
 Points can be displayed by holding down the Ctrl key while the mouse is over the plot.
 
 ### Together
+
+| Action           | Windows/Linux Shortcut | macOS Shortcut         |
+|------------------|------------------------|------------------------|
+| Display Together | Ctrl + T               | ⌘ (Cmd) + T            |
 
 You can view multiple series at the same time using 'Display Together'.  
 The series will then share the horizontal and vertical axis of the first selected series.  
@@ -67,6 +89,10 @@ You can also control the visibility of each series by clicking on its name in th
 <img src="https://github.com/user-attachments/assets/ace4e2a4-f982-4bc0-a3f9-f45b8429ea58" width=800 />
 
 ### Stacked
+
+| Action           | Windows/Linux Shortcut | macOS Shortcut         |
+|------------------|------------------------|------------------------|
+| Display Stacked  | Ctrl + T               | ⌘ (Cmd) + T            |
 
 In this mode, the series are displayed one above the other.  
 The horizontal axes can be linked or kept independent using the 'Shared horizontal axis' option.
@@ -91,3 +117,6 @@ The horizontal axes can be linked or kept independent using the 'Shared horizont
 
 ## Evolution
 
+The code is managed on GitHub, where you are welcome to submit feature requests or bug reports via issues.
+The architecture is designed to easily integrate new processing modules.  
+We encourage you to actively contribute to the development or the documentation.
