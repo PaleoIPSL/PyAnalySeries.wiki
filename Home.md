@@ -39,7 +39,7 @@ It features the menus File, Edit, Processing, Basic Series, Help, and About.
 ## Menu Edit / Display Single - Display Together - Display Stacked
 
 Each row represents a series, a filter, a sampling, or an interpolation.
-Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes.
+Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes. Simply type Ctrl+D to get a Display. Press 'q' to close the window.
 
 ### Single
 
@@ -49,6 +49,20 @@ The window appears like this:
 Points can be displayed by holding down the Ctrl key while the mouse is over the plot.
 
 ### Together
+
+You can view multiple series at the same time using 'Display Together'.  
+The series will then share the horizontal and vertical axis of the first selected series.  
+<img src="https://github.com/user-attachments/assets/1d350bbf-c8b5-4d77-a8a8-5595071637d8" width=800 />
+
+You can also get separated vertical or horizontal axis using the following menu :   
+<img src="https://github.com/user-attachments/assets/9996e392-469c-494d-8d68-946e19e3ac9c" width=200 />
+
+With the 'Separated axis vertical' or 'Separated axis horizontal' option, each series is displayed on its own axis, allowing independent zooming (scroll wheel up or down) and panning.  
+To reset the view to the full range of a given serie, simply press 'a' on the desired axis.  
+This keyboard shortcut restores the axis range limits for all series when applied directly on the plot.  
+You can also control the visibility of each series by clicking on its name in the legend.
+
+<img src="https://github.com/user-attachments/assets/ace4e2a4-f982-4bc0-a3f9-f45b8429ea58" width=800 />
 
 ### Stacked
 
