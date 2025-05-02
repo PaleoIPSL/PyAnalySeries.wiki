@@ -35,6 +35,8 @@ It features the menus File, Edit, Processing, Basic Series, Help, and About.
 
 ## Menu Edit / Cut - Copy - Paste
 
+These standard menus are available to manage the copying or moving of items between different worksheets.  
+Within a single worksheet, you can also reorganize an item by dragging it with the right mouse button held down.
 
 ## Menu Edit / Display Single - Display Together - Display Stacked
 
@@ -66,6 +68,10 @@ You can also control the visibility of each series by clicking on its name in th
 
 ### Stacked
 
+In this mode, the series are displayed one above the other.  
+The horizontal axes can be linked or kept independent using the 'Shared horizontal axis' option.
+
+<img src="https://github.com/user-attachments/assets/fdbb96a1-ed5e-4a4c-925e-721cc634aea3" width=800 />
 
 ## Worksheet
 ### Organize
