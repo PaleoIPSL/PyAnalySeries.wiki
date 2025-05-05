@@ -1,3 +1,5 @@
+
+***
 # Description
 
 PyAnalySeries Reimagined: A Legacy Tool Reborn
@@ -25,6 +27,13 @@ Conception and developments : Patrick Brockmann LSCE/CEA - IPSL
 This project is distributed under the **CeCILL v2.1** license.
 ![CeCILL License](https://img.shields.io/badge/license-CeCILL-blue)
 
+## Evolution
+
+The code is managed on GitHub, where you are welcome to submit feature requests or bug reports via issues.
+The architecture is designed to easily integrate new processing modules.  
+We encourage you to actively contribute to the development or the documentation.
+
+***
 # Design and Interface
 
 The application can be launched from a command line or via a shortcut (see installation procedure)  
@@ -33,7 +42,20 @@ The window that appears is organized as follows :
 
 It features the menus File, Edit, Processing, Basic Series, Help, and About.  
 
-## Menu Edit / Cut - Copy - Paste
+
+****
+## File
+<img src="https://github.com/user-attachments/assets/5479c216-b7af-46a5-9511-643c40b85ad1" width=200 />
+
+### New - Open - Save
+### Import
+### Exit
+
+****
+## Edit 
+<img src="https://github.com/user-attachments/assets/2297870c-174e-4ff6-9b81-0d795ab84773" width=200 />
+
+### Cut - Copy - Paste
 
 These standard menus are available to manage the copying or moving of items between different worksheets.  
 Within a single worksheet, you can also reorganize an item by dragging it with the right mouse button held down.
@@ -44,7 +66,7 @@ Within a single worksheet, you can also reorganize an item by dragging it with t
 | Paste         | Ctrl + V               | ⌘ (Cmd) + V            |
 | Cut           | Ctrl + X               | ⌘ (Cmd) + X            |
 
-## Menu Edit / Display Single - Display Together - Display Stacked
+### Display Single - Display Together - Display Stacked
 
 Each row represents a series, a filter, a sampling, or an interpolation.
 Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes. Simply type Ctrl+D to get a Display. Press 'q' to close the window.
@@ -57,7 +79,9 @@ The interactions available through the Display commands, and more generally in p
 | Pan                   | Axes & Plot      | Click + drag            |
 | Reset view (auto range) | Axes & Plot   | Press **a**             |
 
-### Single
+From the main window of the application, you can control the color of the curves and the orientation of the vertical axis.
+
+#### Single
 
 | Action         | Windows/Linux Shortcut | macOS Shortcut         |
 |----------------|------------------------|------------------------|
@@ -68,7 +92,7 @@ The window appears like this:
 
 Points can be displayed by holding down the Ctrl key while the mouse is over the plot.
 
-### Together
+#### Together
 
 | Action           | Windows/Linux Shortcut | macOS Shortcut         |
 |------------------|------------------------|------------------------|
@@ -88,7 +112,7 @@ You can also control the visibility of each series by clicking on its name in th
 
 <img src="https://github.com/user-attachments/assets/ace4e2a4-f982-4bc0-a3f9-f45b8429ea58" width=800 />
 
-### Stacked
+#### Stacked
 
 | Action           | Windows/Linux Shortcut | macOS Shortcut         |
 |------------------|------------------------|------------------------|
@@ -99,24 +123,18 @@ The horizontal axes can be linked or kept independent using the 'Shared horizont
 
 <img src="https://github.com/user-attachments/assets/fdbb96a1-ed5e-4a4c-925e-721cc634aea3" width=800 />
 
-## Worksheet
-### Organize
-### Save
-### Format
 
+****
 ## Processing
 ### Filtering
 ### Sampling
 ### Interpolation
 
-## Import
-### Series
-### Pointers
-
+****
 ## Basic series
 
-## Evolution
+****
+## Help
 
-The code is managed on GitHub, where you are welcome to submit feature requests or bug reports via issues.
-The architecture is designed to easily integrate new processing modules.  
-We encourage you to actively contribute to the development or the documentation.
+****
+## About
