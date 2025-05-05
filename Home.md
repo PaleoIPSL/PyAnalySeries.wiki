@@ -8,7 +8,7 @@ PyAnalySeries Reimagined: A Legacy Tool Reborn
 
 **PyAnalySeries** is a Python application built on **matplotlib**, with a **PyQt-based graphical interface**, making it easily portable across platforms including **Linux**, **macOS**, and **Windows**.  
 It is designed as a modern continuation of the <a href="https://github.com/PaleoIPSL/AnalySeries" target="_blank">**AnalySeries**</a>, the original application on MacOS, aiming to reproduce its core functionalities within a more robust and portable Python environment.  
-Special attention has been given to **ergonomics**, emphasizing **simplicity** and **clarity**, while offering intuitive interactivity such as **zooming**, **panning**, and **scrolling**, with **linked or independent axes**.  
+Special attention has been given to **ergonomics**, emphasizing **simplicity** and **clarity**, while offering intuitive interactivity such as **zooming**, **panning**, and **scrolling**, with **linked or independent axis**.  
 The core design follows a **"Define then Apply"** workflow for data processing operations such as **filtering**, **sampling**, and **interpolation**.  
 Documents are read and saved in an **open format** spreadsheet (xlsx) with **multiple worksheets** for organization. It is also possible to import series or pointers directly from the **clipboard**, following a simple **copy (Ctrl+C)** operation from an external spreadsheet.  
 The application leverages **robust, well-tested modules** for interpolation, notably **SciPy**, and features an **interactive interface** for defining **interpolation pointers** (formerly known as *Linage* and *Splinage*), allowing for **precise placement and manipulation**—either directly on data points or independently.  
@@ -65,6 +65,7 @@ Use this menu to open a window for importing series or pointers for interpolatio
 1. Copy the columns from a spreadsheet using the clipboard.
 1. Press Ctrl+V to paste them into the window.
 1. You can reorganize if needed the columns using drag and drop.
+1. To start over, simply paste new data — there's no need to delete the previous content.
 
 Multiple formats are supported:
 
@@ -100,9 +101,9 @@ The interactions available through the Display commands, and more generally in p
 
 | Interaction           | Area             | Action / Shortcut       |
 |-----------------------|------------------|--------------------------|
-| Zoom                  | Axes & Plot      | Mouse scroll (up/down)  |
-| Pan                   | Axes & Plot      | Click + drag            |
-| Reset view (auto range) | Axes & Plot   | Press **a**             |
+| Zoom                  | Axis & Plot      | Mouse scroll (up/down)  |
+| Pan                   | Axis & Plot      | Click + drag            |
+| Reset view (auto range) | Axis & Plot   | Press **a**             |
 
 From the main window of the application, you can control the color of the curves and the orientation of the vertical axis.  
 Windows displaying plots with modified series will be redrawn, taking into account the new parameters (color, vertical axis orientation).
@@ -117,6 +118,15 @@ The window appears like this:
 <img src="https://github.com/user-attachments/assets/1b90a5d7-5166-41de-a610-38469b38c6f7" width=800 />
 
 Points can be displayed by holding down the Ctrl key while the mouse is over the plot.
+
+In Display Single mode, in addition to the visible plot in the Plot tab, you have access to several other tabs: Data, Stats, and Info.
+
+The Data tab shows the series values in a two-column table: X and Y.
+Missing values are displayed as nan in orange, and duplicate values (same X values) are highlighted in yellow.  
+<img src="https://github.com/user-attachments/assets/662c88d9-0756-4a0a-9d04-e63b0a1e5056" width=600 />
+
+The Stats tab provides statistical information about the series.  
+<img src="https://github.com/user-attachments/assets/ad316b20-5eac-4dff-b014-436ac32ba184" width=600 />
 
 #### Together
 
@@ -145,7 +155,7 @@ You can also control the visibility of each series by clicking on its name in th
 | Display Stacked  | Ctrl + T               | ⌘ (Cmd) + T            |
 
 In this mode, the series are displayed one above the other.  
-The horizontal axes can be linked or kept independent using the 'Shared horizontal axis' option.
+The horizontal axis can be linked or kept independent using the 'Shared horizontal axis' option.
 
 <img src="https://github.com/user-attachments/assets/fdbb96a1-ed5e-4a4c-925e-721cc634aea3" width=800 />
 
