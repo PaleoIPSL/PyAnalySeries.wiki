@@ -59,7 +59,19 @@ When a worksheet is modified and has not yet been saved to the filesystem, an as
 
 ### Import
 
+<img src="https://github.com/user-attachments/assets/212324e4-5c2a-44bd-9a7b-352cc2271b72" width=600 />
 
+Use this menu to open a window for importing series or pointers for interpolation.
+1. Copy the columns from a spreadsheet using the clipboard.
+1. Press Ctrl+V to paste them into the window.
+1. You can reorganize if needed the columns using drag and drop.
+
+Multiple formats are supported:
+
+Type | Accepted Column Formats
+-- | --
+Pointers | Distorted, Reference
+Series | X, Y or X, Y1, Y2, ...
 
 ### Exit
 You can exit the application using this menu or the 'q' shortcut. A confirmation prompt will appear before closing.
