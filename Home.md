@@ -48,6 +48,13 @@ It features the menus File, Edit, Processing, Basic Series, Help, and About.
 <img src="https://github.com/user-attachments/assets/5479c216-b7af-46a5-9511-643c40b85ad1" />
 
 ### New - Open - Save
+
+A new worksheet can be created to host imported series or items cut from another worksheet.
+Worksheets can be removed from the application (right-click → Remove); note that this does not delete the corresponding file from the filesystem.  
+You can also rename a worksheet — in this case, the associated file on the filesystem will be renamed accordingly.  
+Finally, the display order of worksheets can be adjusted using right-click → Up or Down.  
+<img src="https://github.com/user-attachments/assets/4ae0e594-56c6-4f7c-99ef-57a0c2b4e74c" />
+
 ### Import
 ### Exit
 
@@ -79,7 +86,8 @@ The interactions available through the Display commands, and more generally in p
 | Pan                   | Axes & Plot      | Click + drag            |
 | Reset view (auto range) | Axes & Plot   | Press **a**             |
 
-From the main window of the application, you can control the color of the curves and the orientation of the vertical axis.
+From the main window of the application, you can control the color of the curves and the orientation of the vertical axis.  
+Windows displaying plots with modified series will be redrawn, taking into account the new parameters (color, vertical axis orientation).
 
 #### Single
 
