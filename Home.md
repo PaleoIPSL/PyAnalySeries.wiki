@@ -62,9 +62,9 @@ When a worksheet is modified and has not yet been saved to the filesystem, an as
 <img src="https://github.com/user-attachments/assets/212324e4-5c2a-44bd-9a7b-352cc2271b72" width=600 />
 
 Use this menu to open a window for importing series or pointers for interpolation.
-1. Copy the columns from a spreadsheet using the clipboard.
+1. Copy the columns including the column names from a spreadsheet using the clipboard.
 1. Press Ctrl+V to paste them into the window.
-1. You can reorganize if needed the columns using drag and drop.
+1. If you intent to import pointers, you can reorganize the columns using drag and drop if needed.
 1. To start over, simply paste new data — there's no need to delete the previous content.
 
 Multiple formats are supported:
