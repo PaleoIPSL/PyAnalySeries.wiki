@@ -38,14 +38,14 @@ We encourage you to actively contribute to the development or the documentation.
 
 The application can be launched from a command line or via a shortcut (see installation procedure)  
 The window that appears is organized as follows :  
-<img src="https://github.com/user-attachments/assets/134aaa5d-e105-489b-840e-b51c9ef9b1b9" width=800 />
+<img src="https://github.com/user-attachments/assets/6a24dc3c-3f33-44bb-acd6-de9e1d169b25" width=800 />
 
 It features the menus File, Edit, Processing, Basic Series, Help, and About.  
 
 
 ****
 ## File
-<img src="https://github.com/user-attachments/assets/5479c216-b7af-46a5-9511-643c40b85ad1" width=200 />
+<img src="https://github.com/user-attachments/assets/5479c216-b7af-46a5-9511-643c40b85ad1" />
 
 ### New - Open - Save
 ### Import
@@ -53,7 +53,7 @@ It features the menus File, Edit, Processing, Basic Series, Help, and About.
 
 ****
 ## Edit 
-<img src="https://github.com/user-attachments/assets/2297870c-174e-4ff6-9b81-0d795ab84773" width=200 />
+<img src="https://github.com/user-attachments/assets/2297870c-174e-4ff6-9b81-0d795ab84773" />
 
 ### Cut - Copy - Paste
 
@@ -126,7 +126,9 @@ The horizontal axes can be linked or kept independent using the 'Shared horizont
 
 ****
 ## Processing
-### Filtering
+<img src="https://github.com/user-attachments/assets/1a39a279-c5f5-492c-8daf-6e2fcb306d63" />
+
+### Filter smoothing average
 ### Sampling
 ### Interpolation
 
