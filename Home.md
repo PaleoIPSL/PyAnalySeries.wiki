@@ -55,8 +55,14 @@ You can also rename a worksheet — in this case, the associated file on the fil
 Finally, the display order of worksheets can be adjusted using right-click → Up or Down.  
 <img src="https://github.com/user-attachments/assets/4ae0e594-56c6-4f7c-99ef-57a0c2b4e74c" />
 
+When a worksheet is modified and has not yet been saved to the filesystem, an asterisk '*' is displayed as a suffix to indicate unsaved changes. You can press Ctrl+S to save it.
+
 ### Import
+
+
+
 ### Exit
+You can exit the application using this menu or the 'q' shortcut. A confirmation prompt will appear before closing.
 
 ****
 ## Edit 
