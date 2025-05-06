@@ -22,7 +22,7 @@ Based on:
  * openpyxl
  * PyQt
 
-Conception and developments : Patrick Brockmann LSCE/CEA - IPSL
+Conception and developments: Patrick Brockmann LSCE/CEA - IPSL
 
 This project is distributed under the **CeCILL v2.1** license.
 ![CeCILL License](https://img.shields.io/badge/license-CeCILL-blue)
@@ -37,7 +37,7 @@ We encourage you to actively contribute to the development or the documentation.
 # Design and Interface
 
 The application can be launched from a command line or via a shortcut (see installation procedure)  
-The window that appears is organized as follows :  
+The window that appears is organized as follows:  
 <img src="https://github.com/user-attachments/assets/6a24dc3c-3f33-44bb-acd6-de9e1d169b25" width=800 />
 
 It features the menus File, Edit, Processing, Basic Series, Help, and About.  
@@ -157,7 +157,7 @@ You can view multiple series at the same time using 'Display Together'.
 The series will then share the horizontal and vertical axis of the first selected series.  
 <img src="https://github.com/user-attachments/assets/1d350bbf-c8b5-4d77-a8a8-5595071637d8" width=800 />
 
-You can also get separated vertical or horizontal axis using the following menu :   
+You can also get separated vertical or horizontal axis using the following menu:   
 <img src="https://github.com/user-attachments/assets/9996e392-469c-494d-8d68-946e19e3ac9c" width=200 />
 
 With the 'Separated axis vertical' or 'Separated axis horizontal' option, each series is displayed on its own axis, allowing independent zooming (scroll wheel up or down) and panning.  
@@ -186,10 +186,10 @@ The horizontal axis can be linked or kept independent using the 'Shared horizont
 ### Filter smoothing average
 
 You can define a filter using a centered moving average, based on a convolution.  
-The moving average is calculated as :  
+The moving average is calculated as:  
 $`\text{MA}_i = \frac{1}{N} \sum_{j=0}^{N-1} x_{i+j}`$
 
-Where :
+Where:
 $x_j$ is the original series value at position $j$,  
 $N$ is the window size (must be an odd number),  
 $\text{MA}_i$ is the filtered value at index $i$.
@@ -218,6 +218,11 @@ Once you're satisfied:
 
 ****
 ## Help
+This menu displays the following help information:  
+<img src="https://github.com/user-attachments/assets/a799ef4c-5b77-4f4e-a050-2b2352857070" width=800 />
+
 
 ****
 ## About
+This menu displays the different people involved in this project:  
+<img src="https://github.com/user-attachments/assets/755f9976-3845-4a9b-966a-9f912ffe94ad" width=800 />
