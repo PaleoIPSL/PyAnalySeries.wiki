@@ -108,7 +108,7 @@ Within a single worksheet, you can also reorganize an item by dragging it with t
 | Paste         | Ctrl + V               | ⌘ (Cmd) + V            |
 | Cut           | Ctrl + X               | ⌘ (Cmd) + X            |
 
-### Display Single - Display Together - Display Stacked
+### Display Single - Together - Stacked
 
 Each row represents a series, a filter, a sampling, or an interpolation.
 Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes.  
