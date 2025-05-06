@@ -42,6 +42,10 @@ The window that appears is organized as follows :
 
 It features the menus File, Edit, Processing, Basic Series, Help, and About.  
 
+You can double-click an item in the Name, X, or Y column to add or modify its value.  
+When you hover over the ID, a tooltip appears showing the history and the comment.
+
+
 
 ****
 ## File
@@ -49,20 +53,22 @@ It features the menus File, Edit, Processing, Basic Series, Help, and About.
 
 ### New - Open - Save
 
-A new worksheet can be created to host imported series or items cut from another worksheet.
-Worksheets can be removed from the application (right-click → Remove); note that this does not delete the corresponding file from the filesystem.  
+A new worksheet can be created to host imported series or items cut from another worksheet.  
+Worksheets can be removed from the application (right-click → Remove).  
+Note that this does not delete the corresponding file from the filesystem.  
 You can also rename a worksheet — in this case, the associated file on the filesystem will be renamed accordingly.  
 Finally, the display order of worksheets can be adjusted using right-click → Up or Down.  
 <img src="https://github.com/user-attachments/assets/4ae0e594-56c6-4f7c-99ef-57a0c2b4e74c" />
 
-When a worksheet is modified and has not yet been saved to the filesystem, an asterisk '*' is displayed as a suffix to indicate unsaved changes. You can press Ctrl+S to save it.
+When a worksheet is modified and has not yet been saved to the filesystem, an asterisk * is displayed as a suffix to indicate unsaved changes.  
+You can press Ctrl+S to save any worksheets with unsaved changes.
 
 ### Import
 
 <img src="https://github.com/user-attachments/assets/212324e4-5c2a-44bd-9a7b-352cc2271b72" width=600 />
 
 Use this menu to open a window for importing series or pointers for interpolation.
-1. Copy the columns including the column names from a spreadsheet using the clipboard.
+1. Copy the columns including the column names from a spreadsheet using the clipboard with a Ctrl+C.
 1. Press Ctrl+V to paste them into the window.
 1. If you intent to import pointers, you can reorganize the columns using drag and drop if needed.
 1. To start over, simply paste new data — there's no need to delete the previous content.
@@ -75,7 +81,8 @@ Pointers | Distorted, Reference
 Series | X, Y or X, Y1, Y2, ...
 
 ### Exit
-You can exit the application using this menu or the 'q' shortcut. A confirmation prompt will appear before closing.
+You can exit the application using this menu or the 'Q' shortcut.  
+A confirmation prompt will appear before closing.
 
 ****
 ## Edit 
@@ -95,7 +102,8 @@ Within a single worksheet, you can also reorganize an item by dragging it with t
 ### Display Single - Display Together - Display Stacked
 
 Each row represents a series, a filter, a sampling, or an interpolation.
-Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes. Simply type Ctrl+D to get a Display. Press 'q' to close the window.
+Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes.  
+Simply type Ctrl+D to get a Display. Press 'Q' to close the window.
 
 The interactions available through the Display commands, and more generally in plots, include:
 
@@ -103,7 +111,7 @@ The interactions available through the Display commands, and more generally in p
 |-----------------------|------------------|--------------------------|
 | Zoom                  | Axis & Plot      | Mouse scroll (up/down)  |
 | Pan                   | Axis & Plot      | Click + drag            |
-| Reset view (auto range) | Axis & Plot   | Press **a**             |
+| Reset view (auto range) | Axis & Plot   | Press **A**             |
 
 From the main window of the application, you can control the color of the curves and the orientation of the vertical axis.  
 Windows displaying plots with modified series will be redrawn, taking into account the new parameters (color, vertical axis orientation).
