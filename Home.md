@@ -179,23 +179,20 @@ The horizontal axis can be linked or kept independent using the 'Shared horizont
 
 ### Filter smoothing average
 
-You can define a filter using a convolution, such as a simple moving average.  
-The moving average is computed with the following formula :
-
+You can define a filter using a centered moving average, based on a convolution.  
+The moving average is calculated as :  
 $\text{MA}_i = \frac{1}{N} \sum_{j=0}^{N-1} x_{i+j}$
 
-$$
-\text{MA}_i = \frac{1}{N} \sum_{j=0}^{N-1} x_{i+j}
-$$
+Where :
+$x_j$ is the original series value at position $j$,  
+$N$ is the window size (must be an odd number),  
+$\text{MA}_i$ is the filtered value at index $i$.
 
-This operation smooths the data by averaging values over a sliding window.  
-Only central values for which the full window fits in the data range are retained.
-
-You can adjust the window size to control the amount of smoothing and immediately view the result.
-
-Once you're satisfied :
-* You can save both the filter and the filtered series.
-* The saved filter can be reused on other series using the "Apply Filter" function.
+Because the window size is odd, the result is centered: each output value is aligned with the center of the window.  
+You can adjust the window size to control how much smoothing is applied and immediately view the effect.  
+Once you're satisfied:
+* You can save the filter and the filtered series.  
+* The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Processing menu.
 
 <img src="https://github.com/user-attachments/assets/0e1baa63-362a-4d7c-9605-0d8f1ac2c1d3" width=800 />
 
