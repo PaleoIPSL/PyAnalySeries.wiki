@@ -209,7 +209,7 @@ Once you're satisfied:
 
 ### Interpolation
 
-<img src="https://github.com/user-attachments/assets/" width=800 />
+<img src="https://github.com/user-attachments/assets/4b7116d4-976d-49c4-b8ad-074e35ff45d5" width=800 />
 
 ****
 ## Basic series
