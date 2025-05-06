@@ -197,7 +197,7 @@ $\text{MA}_i$ is the filtered value at index $i$.
 Because the window size is odd, the result is centered: each output value is aligned with the center of the window.  
 You can adjust the window size to control how much smoothing is applied and immediately view the effect.  
 Once you're satisfied:
-* You can save the filter and the filtered series.  
+* You can save the filter and the filtered serie.  
 * The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Processing menu.
 
 <img src="https://github.com/user-attachments/assets/0e1baa63-362a-4d7c-9605-0d8f1ac2c1d3" width=800 />
@@ -205,12 +205,16 @@ Once you're satisfied:
 ### Sampling
 
 
-
+<img src="https://github.com/user-attachments/assets/" width=800 />
 
 ### Interpolation
 
+<img src="https://github.com/user-attachments/assets/" width=800 />
+
 ****
 ## Basic series
+
+<img src="https://github.com/user-attachments/assets/" width=800 />
 
 ****
 ## Help
