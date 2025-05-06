@@ -204,8 +204,8 @@ Once you're satisfied:
 
 ### Sampling
 
+<img src="https://github.com/user-attachments/assets/52ba7120-f4a1-42a7-8288-30dde04f30b9" width=800 />
 
-<img src="https://github.com/user-attachments/assets/" width=800 />
 
 ### Interpolation
 
@@ -214,7 +214,7 @@ Once you're satisfied:
 ****
 ## Basic series
 
-<img src="https://github.com/user-attachments/assets/" width=800 />
+<img src="https://github.com/user-attachments/assets/ec6642c0-0835-43f5-964b-69efa82620c9" width=800 />
 
 ****
 ## Help
