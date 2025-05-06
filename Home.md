@@ -45,7 +45,13 @@ It features the menus File, Edit, Processing, Basic Series, Help, and About.
 You can double-click an item in the Name, X, or Y column to add or modify its value.  
 When you hover over the ID, a tooltip appears showing the history and the comment.
 
-
+Icon | Description
+-- | --
+<img src="https://github.com/user-attachments/assets/2f225045-633f-4648-a589-04eb6ba3d09e" width=20 /> | Serie
+<img src="https://github.com/user-attachments/assets/96227677-c475-4aa7-8e77-9e8c6175079e" width=20 /> | Serie with duplicated index points (X)
+<img src="https://github.com/user-attachments/assets/1a6ec6ec-067b-439d-b3a7-2e610b40a57e" width=20 /> | Filter
+<img src="https://github.com/user-attachments/assets/be50f3aa-019c-4ac4-ba18-2a92d135f21e" width=20 /> | Sample
+<img src="https://github.com/user-attachments/assets/5716d142-ac51-4763-8f39-05acc05889f9" width=20 /> | Interpolate
 
 ****
 ## File
@@ -181,7 +187,7 @@ The horizontal axis can be linked or kept independent using the 'Shared horizont
 
 You can define a filter using a centered moving average, based on a convolution.  
 The moving average is calculated as :  
-$\text{MA}_i = \frac{1}{N} \sum_{j=0}^{N-1} x_{i+j}$
+$`\text{MA}_i = \frac{1}{N} \sum_{j=0}^{N-1} x_{i+j}`$
 
 Where :
 $x_j$ is the original series value at position $j$,  
@@ -197,6 +203,10 @@ Once you're satisfied:
 <img src="https://github.com/user-attachments/assets/0e1baa63-362a-4d7c-9605-0d8f1ac2c1d3" width=800 />
 
 ### Sampling
+
+
+
+
 ### Interpolation
 
 ****
