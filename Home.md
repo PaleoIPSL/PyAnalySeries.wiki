@@ -80,6 +80,9 @@ Type | Accepted Column Formats
 Pointers | Distorted, Reference
 Series | X, Y or X, Y1, Y2, ...
 
+When importing series, missing values are allowed for Y but not for the X index.  
+When importing pointers, missing values are not allowed.
+
 ### Exit
 You can exit the application using this menu or the 'Q' shortcut.  
 A confirmation prompt will appear before closing.
@@ -136,6 +139,8 @@ Missing values are displayed as nan in orange, and duplicate values (same X valu
 The Stats tab provides statistical information about the series.  
 <img src="https://github.com/user-attachments/assets/ad316b20-5eac-4dff-b014-436ac32ba184" width=600 />
 
+From the Info tab, you can read the hostory and write some text as comment.
+
 #### Together
 
 | Action           | Windows/Linux Shortcut | macOS Shortcut         |
@@ -173,6 +178,27 @@ The horizontal axis can be linked or kept independent using the 'Shared horizont
 <img src="https://github.com/user-attachments/assets/1a39a279-c5f5-492c-8daf-6e2fcb306d63" />
 
 ### Filter smoothing average
+
+You can define a filter using a convolution, such as a simple moving average.  
+The moving average is computed with the following formula :
+
+$\text{MA}_i = \frac{1}{N} \sum_{j=0}^{N-1} x_{i+j}$
+
+$$
+\text{MA}_i = \frac{1}{N} \sum_{j=0}^{N-1} x_{i+j}
+$$
+
+This operation smooths the data by averaging values over a sliding window.  
+Only central values for which the full window fits in the data range are retained.
+
+You can adjust the window size to control the amount of smoothing and immediately view the result.
+
+Once you're satisfied :
+* You can save both the filter and the filtered series.
+* The saved filter can be reused on other series using the "Apply Filter" function.
+
+<img src="https://github.com/user-attachments/assets/0e1baa63-362a-4d7c-9605-0d8f1ac2c1d3" width=800 />
+
 ### Sampling
 ### Interpolation
 
