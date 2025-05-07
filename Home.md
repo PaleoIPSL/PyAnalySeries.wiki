@@ -90,7 +90,7 @@ When importing series, missing values are allowed for Y but not for the X index.
 When importing pointers, missing values are not allowed.
 
 ### Exit
-You can exit the application using this menu or the 'Q' shortcut.  
+You can exit the application using this menu or the key 'Q' as shortcut.  
 A confirmation prompt will appear before closing.
 
 ****
