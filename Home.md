@@ -89,6 +89,8 @@ Series | X, Y or X, Y1, Y2, ...
 When importing series, missing values are allowed for Y but not for the X index.  
 When importing pointers, missing values are not allowed.
 
+During import, the X values (index) do not need to be ordered. However, plots will always display the series using an increasing index.
+
 ### Exit
 You can exit the application using this menu or the key 'Q' as shortcut.  
 A confirmation prompt will appear before closing.
