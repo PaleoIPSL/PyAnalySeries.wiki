@@ -38,9 +38,9 @@ We encourage you to actively contribute to the development or the documentation.
 
 The application can be launched from a command line or via a shortcut (see installation procedure)  
 The window that appears is organized as follows:  
-<img src="https://github.com/user-attachments/assets/6a24dc3c-3f33-44bb-acd6-de9e1d169b25" width=800 />
+<img src="https://github.com/user-attachments/assets/2f843d5d-cbe4-4427-a72b-3bca148f1eed" width=800 />
 
-It features the menus File, Edit, Processing, Basic Series, Help, and About.  
+It features the menus File, Edit, Create, Process, Help, and About.  
 
 You can double-click an item in the Name, X, or Y column to add or modify its value.  
 When you hover over the ID, a tooltip appears showing the history and the comment.
@@ -68,28 +68,6 @@ Finally, the display order of worksheets can be adjusted using right-click → U
 
 When a worksheet is modified and has not yet been saved to the filesystem, an asterisk * is displayed as a suffix to indicate unsaved changes.  
 You can press Ctrl+S to save any worksheets with unsaved changes.
-
-### Import
-
-<img src="https://github.com/user-attachments/assets/212324e4-5c2a-44bd-9a7b-352cc2271b72" width=600 />
-
-Use this menu to open a window for importing series or pointers for interpolation.
-1. Copy the columns including the column names from a spreadsheet using the clipboard with a Ctrl+C.
-1. Press Ctrl+V to paste them into the window.
-1. If you intent to import pointers, you can reorganize the columns using drag and drop if needed.
-1. To start over, simply paste new data — there's no need to delete the previous content.
-
-Multiple formats are supported:
-
-Type | Accepted Column Formats
--- | --
-Pointers | Distorted, Reference
-Series | X, Y or X, Y1, Y2, ...
-
-When importing series, missing values are allowed for Y but not for the X index.  
-When importing pointers, missing values are not allowed.
-
-During import, the X values (index) do not need to be ordered. However, plots will always display the series using an increasing index.
 
 ### Exit
 You can exit the application using this menu or the key 'Q' as shortcut.  
@@ -180,9 +158,39 @@ The horizontal axis can be linked or kept independent using the 'Shared horizont
 
 <img src="https://github.com/user-attachments/assets/fdbb96a1-ed5e-4a4c-925e-721cc634aea3" width=800 />
 
+****
+## Create
+
+### Import data
+
+<img src="https://github.com/user-attachments/assets/674a5fc7-dd33-4ff2-95cf-096b36b50e5e" width=600 />
+
+Use this menu to open a window for importing series or pointers for interpolation.
+1. Copy the columns including the column names from a spreadsheet using the clipboard with a Ctrl+C.
+1. Press Ctrl+V to paste them into the window.
+1. If you intent to import pointers, you can reorganize the columns using drag and drop if needed.
+1. To start over, simply paste new data — there's no need to delete the previous content.
+
+Multiple formats are supported:
+
+Type | Accepted Column Formats
+-- | --
+Pointers | Distorted, Reference
+Series | X, Y or X, Y1, Y2, ...
+
+When importing series, missing values are allowed for Y but not for the X index.  
+When importing pointers, missing values are not allowed.
+
+During import, the X values (index) do not need to be ordered. However, plots will always display the series using an increasing index.
+
+### Random serie
+
+### Insolation / Astronomical serie
+
+<img src="https://github.com/user-attachments/assets/ec6642c0-0835-43f5-964b-69efa82620c9" width=800 />
 
 ****
-## Processing
+## Process
 <img src="https://github.com/user-attachments/assets/1a39a279-c5f5-492c-8daf-6e2fcb306d63" />
 
 ### Filter smoothing average
@@ -200,7 +208,7 @@ Because the window size is odd, the result is centered: each output value is ali
 You can adjust the window size to control how much smoothing is applied and immediately view the effect.  
 Once you're satisfied:
 * You can save the filter and the filtered serie.  
-* The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Processing menu.
+* The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Process menu.
 
 <img src="https://github.com/user-attachments/assets/0e1baa63-362a-4d7c-9605-0d8f1ac2c1d3" width=800 />
 
@@ -212,11 +220,6 @@ Once you're satisfied:
 ### Interpolation
 
 <img src="https://github.com/user-attachments/assets/4b7116d4-976d-49c4-b8ad-074e35ff45d5" width=800 />
-
-****
-## Basic series
-
-<img src="https://github.com/user-attachments/assets/ec6642c0-0835-43f5-964b-69efa82620c9" width=800 />
 
 ****
 ## Help
