@@ -55,9 +55,7 @@ Icon | Description
 
 ****
 ## File
-
-<img src="https://github.com/user-attachments/assets/" width=400 />
-![menuFile](https://github.com/user-attachments/assets/d0ec65f2-e580-42f8-9b4c-9065b6cbedd7)
+<img src="https://github.com/user-attachments/assets/d0ec65f2-e580-42f8-9b4c-9065b6cbedd7" width=400 />
 
 ### New - Open - Save
 
