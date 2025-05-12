@@ -259,14 +259,14 @@ The available interactions are listed in the table below  (also accessible from 
 
 | Action                                                      | Description                                      |
 |-------------------------------------------------------------|--------------------------------------------------|
-| Hold `shift` while left-clicking on a curve                 | Create or move a pointer                         |
-| Hold `ctrl` on a plot                                       | Display points of the curve                      |
-| Hold `ctrl` on a plot while left-clicking on a curve        | Create or move a pointer snapped to a data point |
-| Press `c` key                                               | Connect pointers                                 |
-| Hold `x` while left-clicking on a connection                | Delete the connection and its associated pointers|
-| Press `u` key                                               | Undo last connection                             |
-| Press `X` key                                               | Delete all pointers and connections              |
-| Press `z` key                                               | Show or hide interpolated curve                  |
+| Hold `shift key` while left click on a curve                | Create or move a pointer                         |
+| Hold down `ctrl key` on a plot                              | Display points of the curve                      |
+| Hold down `ctrl key` on a plot while left click on a curve  | Create or move a pointer snapped to a data point |
+| Press `c key`                                               | Connect pointers                                 |
+| Hold down `x key` while left click on a connection          | Delete the connection and its associated pointers|
+| Press `u key`                                               | Undo last connection                             |
+| Press `X key`                                               | Delete all pointers and connections              |
+| Press `z key`                                               | Display/Hide interpolated curve                  |
 
 ****
 ## Help
