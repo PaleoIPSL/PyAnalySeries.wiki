@@ -271,10 +271,9 @@ The available interactions are listed in the table below  (also accessible from 
 ****
 ## Help
 This menu displays the following help information:  
-<img src="https://github.com/user-attachments/assets/a799ef4c-5b77-4f4e-a050-2b2352857070" width=800 />
-
+<img src="https://github.com/user-attachments/assets/ec1452d2-8907-4249-b90d-129db7da8302" width=600 />
 
 ****
 ## About
 This menu displays the different people involved in this project:  
-<img src="https://github.com/user-attachments/assets/755f9976-3845-4a9b-966a-9f912ffe94ad" width=800 />
+<img src="https://github.com/user-attachments/assets/755f9976-3845-4a9b-966a-9f912ffe94ad" width=600 />
