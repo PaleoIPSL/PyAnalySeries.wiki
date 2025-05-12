@@ -187,6 +187,8 @@ During import, the X values (index) do not need to be ordered. However, plots wi
 ### Random serie
 <img src="https://github.com/user-attachments/assets/5076bf52-7493-4896-9b8c-91154db7c3a9" width=800 />
 
+
+
 ### Insolation / Astronomical serie
 <img src="https://github.com/user-attachments/assets/ec6642c0-0835-43f5-964b-69efa82620c9" width=800 />
 
