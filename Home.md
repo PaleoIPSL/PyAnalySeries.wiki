@@ -187,10 +187,15 @@ During import, the X values (index) do not need to be ordered. However, plots wi
 ### Random serie
 <img src="https://github.com/user-attachments/assets/5076bf52-7493-4896-9b8c-91154db7c3a9" width=800 />
 
-
+This menu opens a window to generate a serie with random values. You can control the X-axis excursion, the number of points, and the Y-axis range.  
+This window is primarily intended for demonstration purposes, along with the associated class (resources/defineRandomWindow.py).
 
 ### Insolation / Astronomical serie
 <img src="https://github.com/user-attachments/assets/ec6642c0-0835-43f5-964b-69efa82620c9" width=800 />
+
+This menu opens a window for generating time series based on astronomical parameters and insolation quantities.  
+Different types of astronomical solutions are available, each with its own range of validity. Some insolation quantities are only available for specific solution types.  
+The code behind these features is based on the work and original code developed by researcher Didier Paillard.
 
 ****
 ## Process
