@@ -262,11 +262,11 @@ The available interactions are listed in the table below  (also accessible from 
 | Hold `shift` while left-clicking on a curve                 | Create or move a pointer                         |
 | Hold `ctrl` on a plot                                       | Display points of the curve                      |
 | Hold `ctrl` on a plot while left-clicking on a curve        | Create or move a pointer snapped to a data point |
-| Press `c`                                                   | Connect pointers                                 |
+| Press `c` key                                               | Connect pointers                                 |
 | Hold `x` while left-clicking on a connection                | Delete the connection and its associated pointers|
-| Press `u`                                                   | Undo last connection                             |
-| Press `X`                                                   | Delete all pointers and connections              |
-| Press `z`                                                   | Show or hide interpolated curve                  |
+| Press `u` key                                               | Undo last connection                             |
+| Press `X` key                                               | Delete all pointers and connections              |
+| Press `z` key                                               | Show or hide interpolated curve                  |
 
 ****
 ## Help
