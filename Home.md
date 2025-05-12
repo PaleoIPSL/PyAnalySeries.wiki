@@ -225,6 +225,38 @@ Once you're satisfied:
 ### Interpolation
 <img src="https://github.com/user-attachments/assets/4b7116d4-976d-49c4-b8ad-074e35ff45d5" width=800 />
 
+**This menu opens a window that provides the core functionality of the application.**    
+In this window, you can interpolate two data series by interactively placing correspondence pointers along their X-values.  
+These pointers appear as vertical dashed lines and can be placed using **Shift + left-click**.  
+You are free to reposition the pointers on each plot as long as they are not yet connected (key 'c').  
+Once at least two connections are defined, the lower curve becomes available, interpolated onto the upper one (key 'z').  
+
+You can place the pointers either **between points** (transitional zones) or **directly on data points** by pressing **Ctrl + left-click**.
+
+You can switch between the different series selected when launching the window.  
+This allows you to explore how various quantities respond to interpolation in real time.
+
+Two interpolation methods are available:
+* **Linear interpolation**, which connects points with straight lines, and
+* **PCHIP** (Piecewise Cubic Hermite Interpolating Polynomial), which preserves the shape and monotonicity of the data.  
+PCHIP offers smoother transitions and avoids overshooting, making it more suitable when working with non-uniform or oscillating data.  
+
+You can remove the last pointer (u) and re-add it, which makes it easy to observe its effect.  
+You can also remove all pointers (X).  
+
+The available interactions are listed in the table below  (also accessible from the Help menu):
+
+| Action                                                      | Description                                      |
+|-------------------------------------------------------------|--------------------------------------------------|
+| Hold `shift` while left-clicking on a curve                 | Create or move a pointer                         |
+| Hold `ctrl` on a plot                                       | Display points of the curve                      |
+| Hold `ctrl` on a plot while left-clicking on a curve        | Create or move a pointer snapped to a data point |
+| Press `c`                                                   | Connect pointers                                 |
+| Hold `x` while left-clicking on a connection                | Delete the connection and its associated pointers|
+| Press `u`                                                   | Undo last connection                             |
+| Press `X`                                                   | Delete all pointers and connections              |
+| Press `z`                                                   | Show or hide interpolated curve                  |
+
 ****
 ## Help
 This menu displays the following help information:  
