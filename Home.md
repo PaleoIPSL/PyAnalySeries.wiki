@@ -251,8 +251,9 @@ Two interpolation methods are available:
 * **PCHIP** (Piecewise Cubic Hermite Interpolating Polynomial), which preserves the shape and monotonicity of the data.  
 PCHIP offers smoother transitions and avoids overshooting, making it more suitable when working with non-uniform or oscillating data.  
 
-You can remove the last pointer (u) and re-add it, which makes it easy to observe its effect.  
-You can also remove all pointers (X).  
+You can remove the last pointer (key 'u') and re-add it, which makes it easy to observe its effect.  
+You can also remove all pointers (key 'X'). 
+When the interpolated curve is displayed (key 'z'), the interpolated X-axis appears at the top of the plot.   
 
 The available interactions are listed in the table below  (also accessible from the Help menu):
 
