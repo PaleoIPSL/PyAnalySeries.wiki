@@ -56,14 +56,17 @@ Icon | Description
 ****
 ## File
 
+<img src="https://github.com/user-attachments/assets/" width=400 />
+![menuFile](https://github.com/user-attachments/assets/d0ec65f2-e580-42f8-9b4c-9065b6cbedd7)
+
 ### New - Open - Save
 
 A new worksheet can be created to host imported series or items cut from another worksheet.  
 Worksheets can be removed from the application (right-click → Remove).  
 Note that this does not delete the corresponding file from the filesystem.  
 You can also rename a worksheet — in this case, the associated file on the filesystem will be renamed accordingly.  
-Finally, the display order of worksheets can be adjusted using right-click → Up or Down.  
-<img src="https://github.com/user-attachments/assets/377e483e-0f5b-4e24-8638-3ee629621cdd" />
+Finally, the display order of worksheets can be adjusted using right-click → Up or Down.    
+<img src="https://github.com/user-attachments/assets/1e675f0b-1207-4997-818c-283405dfebd4" width=400 />
 
 When a worksheet is modified and has not yet been saved to the filesystem, an asterisk * is displayed as a suffix to indicate unsaved changes.  
 You can press Ctrl+S to save any worksheets with unsaved changes.
@@ -74,6 +77,7 @@ A confirmation prompt will appear before closing.
 
 ****
 ## Edit 
+<img src="https://github.com/user-attachments/assets/f55271a3-83de-43eb-aa57-ee1aaedd799e" width=400 />
 
 ### Cut - Copy - Paste
 
@@ -158,6 +162,7 @@ The horizontal axis can be linked or kept independent using the 'Shared horizont
 
 ****
 ## Create
+<img src="https://github.com/user-attachments/assets/96ebb602-e891-4503-b0c6-ed3b22722408" width=400 />
 
 ### Import data
 
@@ -189,6 +194,7 @@ During import, the X values (index) do not need to be ordered. However, plots wi
 
 ****
 ## Process
+<img src="https://github.com/user-attachments/assets/769a0144-8098-4ddb-a448-e90700be2db1" width=400 />
 
 ### Filter smoothing average
 
