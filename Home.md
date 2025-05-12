@@ -221,6 +221,16 @@ Once you're satisfied:
 ### Sampling
 <img src="https://github.com/user-attachments/assets/52ba7120-f4a1-42a7-8288-30dde04f30b9" width=800 />
 
+This window allows you to resample a dataset either using a regular step or based on the X-values of another series.  
+You can choose between different types of interpolation methods:
+
+| Interpolation type | Description                                  |
+|--------------------|----------------------------------------------|
+| nearest            | Nearest-neighbor interpolation               |
+| zero               | Step function interpolation to the left      |
+| linear             | Straight-line interpolation between points   |
+| quadratic          | Second-order spline interpolation            |
+| cubic              | Third-order spline interpolation             |
 
 ### Interpolation
 <img src="https://github.com/user-attachments/assets/4b7116d4-976d-49c4-b8ad-074e35ff45d5" width=800 />
