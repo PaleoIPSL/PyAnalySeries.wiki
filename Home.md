@@ -55,7 +55,6 @@ Icon | Description
 
 ****
 ## File
-<img src="https://github.com/user-attachments/assets/5479c216-b7af-46a5-9511-643c40b85ad1" />
 
 ### New - Open - Save
 
@@ -64,7 +63,7 @@ Worksheets can be removed from the application (right-click → Remove).
 Note that this does not delete the corresponding file from the filesystem.  
 You can also rename a worksheet — in this case, the associated file on the filesystem will be renamed accordingly.  
 Finally, the display order of worksheets can be adjusted using right-click → Up or Down.  
-<img src="https://github.com/user-attachments/assets/4ae0e594-56c6-4f7c-99ef-57a0c2b4e74c" />
+<img src="https://github.com/user-attachments/assets/377e483e-0f5b-4e24-8638-3ee629621cdd" />
 
 When a worksheet is modified and has not yet been saved to the filesystem, an asterisk * is displayed as a suffix to indicate unsaved changes.  
 You can press Ctrl+S to save any worksheets with unsaved changes.
@@ -75,7 +74,6 @@ A confirmation prompt will appear before closing.
 
 ****
 ## Edit 
-<img src="https://github.com/user-attachments/assets/2297870c-174e-4ff6-9b81-0d795ab84773" />
 
 ### Cut - Copy - Paste
 
@@ -191,7 +189,6 @@ During import, the X values (index) do not need to be ordered. However, plots wi
 
 ****
 ## Process
-<img src="https://github.com/user-attachments/assets/1a39a279-c5f5-492c-8daf-6e2fcb306d63" />
 
 ### Filter smoothing average
 
