@@ -163,7 +163,6 @@ The horizontal axis can be linked or kept independent using the 'Shared horizont
 <img src="https://github.com/user-attachments/assets/96ebb602-e891-4503-b0c6-ed3b22722408" width=400 />
 
 ### Import data
-
 <img src="https://github.com/user-attachments/assets/674a5fc7-dd33-4ff2-95cf-096b36b50e5e" width=600 />
 
 Use this menu to open a window for importing series or pointers for interpolation.
@@ -202,6 +201,7 @@ The code behind these features is based on the work and original code developed 
 <img src="https://github.com/user-attachments/assets/769a0144-8098-4ddb-a448-e90700be2db1" width=400 />
 
 ### Filter smoothing average
+<img src="https://github.com/user-attachments/assets/0e1baa63-362a-4d7c-9605-0d8f1ac2c1d3" width=800 />
 
 You can define a filter using a centered moving average, based on a convolution.  
 The moving average is calculated as:  
@@ -218,15 +218,11 @@ Once you're satisfied:
 * You can save the filter and the filtered serie.  
 * The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Process menu.
 
-<img src="https://github.com/user-attachments/assets/0e1baa63-362a-4d7c-9605-0d8f1ac2c1d3" width=800 />
-
 ### Sampling
-
 <img src="https://github.com/user-attachments/assets/52ba7120-f4a1-42a7-8288-30dde04f30b9" width=800 />
 
 
 ### Interpolation
-
 <img src="https://github.com/user-attachments/assets/4b7116d4-976d-49c4-b8ad-074e35ff45d5" width=800 />
 
 ****
