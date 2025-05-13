@@ -285,8 +285,11 @@ The second tab displays a plot of the pointers (x vs y) in blue, and the gradien
 <img src="https://github.com/user-attachments/assets/6b1e3b4f-c92a-456a-a588-bde16ed7064a" width=400 />
 
 ### Apply Filter, Sampling, Interpolation
+Once you have defined a FILTER, a SAMPLING, or an INTERPOLATION, you can reuse it to apply the same process to other series.  
+To do this, select the series and the process to apply.  
+The transformed series will appear below the original ones.
 
-...
+<img src="https://github.com/user-attachments/assets/d5a10933-e813-4b6a-a118-8a167d995d84" width=800 />
 
 ****
 ## Help
