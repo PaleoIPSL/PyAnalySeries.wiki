@@ -277,6 +277,13 @@ The available interactions are listed in the table below  (also accessible from 
 | Press `X key`                                               | Delete all pointers and connections              |
 | Press `z key`                                               | Display/Hide interpolated curve                  |
 
+From this window, you have access to two tabs: 'Pointers' and 'Pointers plot'.
+The first tab displays the pointer coordinates (x, y) in a table format.  
+<img src="https://github.com/user-attachments/assets/7e2c0fc9-0d1f-4938-8d28-d9874ea43461" width=400 />
+
+The second tab displays a plot of the pointers (x vs y) and the gradient (dy/dx).  
+<img src="https://github.com/user-attachments/assets/6b1e3b4f-c92a-456a-a588-bde16ed7064a" width=400 />
+
 ****
 ## Help
 This menu displays the following help information:  
