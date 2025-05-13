@@ -281,7 +281,7 @@ From the interpolation window (or Display INTERPOLATION window), you have access
 The first tab displays the pointer coordinates (x, y) in a table spreadsheet format.  
 <img src="https://github.com/user-attachments/assets/7e2c0fc9-0d1f-4938-8d28-d9874ea43461" width=400 />
 
-The second tab displays a plot of the pointers (x vs y) and the gradient (dy/dx).  
+The second tab displays a plot of the pointers (x vs y) in blue, and the gradient (dy/dx) in orange.   
 <img src="https://github.com/user-attachments/assets/6b1e3b4f-c92a-456a-a588-bde16ed7064a" width=400 />
 
 ****
