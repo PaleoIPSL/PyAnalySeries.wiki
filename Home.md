@@ -238,7 +238,7 @@ When the **'Integration'** option is disabled, the time series is resampled by d
 
 #### Integrated Sampling
 
-When the **'Integration'** option is enabled, resampling is performed by averaging the values of the curve over intervals defined between midpoints of consecutive sampling points. The underlying curve is modeled as a continuous function using `scipy.interpolate.interp1d`, and numerical integration is performed on each interval using **fixed-point Gaussian quadrature** (`fixed_quad`). This technique yields smoothed values that reflect the area under the curve, making it more suitable for low-resolution sampling or analyses focused on cumulative or average behavior.
+When the **'Integration'** option is enabled, resampling is performed by averaging the values of the curve over intervals defined between midpoints of consecutive sampling points. The underlying curve is modeled as a continuous function using `scipy.interpolate.interp1d`, and numerical integration is performed on each interval using **fixed-point Gaussian quadrature** (`fixed_quad`). This technique yields smoothed values that reflect the area under the curve, making it more suitable for low-resolution sampling or analyses focused on cumulative or average behavior. The boundaries of each integration interval are visually indicated by dashed vertical lines on the plot.
 
 ### Interpolation
 <img src="https://github.com/user-attachments/assets/4b7116d4-976d-49c4-b8ad-074e35ff45d5" width=800 />
