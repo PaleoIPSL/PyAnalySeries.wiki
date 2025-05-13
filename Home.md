@@ -232,6 +232,14 @@ You can choose between different types of interpolation methods:
 | quadratic          | Second-order spline interpolation            |
 | cubic              | Third-order spline interpolation             |
 
+#### Standard Sampling
+
+When the **'Integration'** option is disabled, the time series is resampled by directly interpolating values at the specified sampling points. This interpolation uses the selected method (`'nearest'`, `'zero'`, `'linear'`, `'quadratic'`, `'cubic'`, etc.) and fills missing data in both directions. This approach is efficient and well suited for pointwise resampling where a direct value estimate at each sampling position is desired.
+
+#### Integrated Sampling
+
+When the **'Integration'** option is enabled, resampling is performed by averaging the values of the curve over intervals defined between midpoints of consecutive sampling points. The underlying curve is modeled as a continuous function using `scipy.interpolate.interp1d`, and numerical integration is performed on each interval using **fixed-point Gaussian quadrature** (`fixed_quad`). This technique yields smoothed values that reflect the area under the curve, making it more suitable for low-resolution sampling or analyses focused on cumulative or average behavior.
+
 ### Interpolation
 <img src="https://github.com/user-attachments/assets/4b7116d4-976d-49c4-b8ad-074e35ff45d5" width=800 />
 
