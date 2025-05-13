@@ -284,6 +284,10 @@ The first tab displays the pointer coordinates (x, y) in a table spreadsheet for
 The second tab displays a plot of the pointers (x vs y) in blue, and the gradient (dy/dx) in orange.   
 <img src="https://github.com/user-attachments/assets/6b1e3b4f-c92a-456a-a588-bde16ed7064a" width=400 />
 
+### Apply Filter, Sampling, Interpolation
+
+...
+
 ****
 ## Help
 This menu displays the following help information:  
