@@ -256,10 +256,11 @@ You can switch between the different series selected when launching the window.
 This allows you to explore how various quantities respond to interpolation in real time.
 
 Two interpolation methods are available:
-* **Linear interpolation**, which connects points with straight lines, and
-* **PCHIP** (Piecewise Cubic Hermite Interpolating Polynomial), which preserves the shape and monotonicity of the data.  
-PCHIP offers smoother transitions and avoids overshooting, making it more suitable when working with non-uniform or oscillating data.  
+* **Linear interpolation**, the interpolation constructs a piecewise linear transformation between two coordinate sets. The function linearly maps values from X2 back to the corresponding positions in the X1 domain, preserving a continuous relationship across the data range. For inputs outside the original range, the mapping is extended using linear extrapolation, ensuring consistent behavior beyond known data points.
 
+* **PCHIP** (Piecewise Cubic Hermite Interpolating Polynomial), which preserves the shape and monotonicity of the data.  
+PCHIP offers smoother transitions and avoids overshooting, making it more suitable when working with non-uniform or oscillating data. Outside the range, linear extrapolation is applied using the slope of the nearest segment to ensure stable results.
+  
 You can remove the last pointer (key 'u') and re-add it, which makes it easy to observe its effect.  
 You can also remove all pointers (key 'X'). 
 When the interpolated curve is displayed (key 'z'), the interpolated X-axis appears at the top of the plot.   
