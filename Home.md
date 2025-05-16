@@ -122,6 +122,8 @@ The Data tab shows the series values in a two-column table: X and Y.
 Missing values are displayed as nan in orange, and duplicate values (same X values) are highlighted in yellow.  
 <img src="https://github.com/user-attachments/assets/662c88d9-0756-4a0a-9d04-e63b0a1e5056" width=600 />
 
+If needed, you can copy the serie values using Ctrl+C (or Cmd+C on Mac) to the clipboard for pasting into a spreadsheet.
+
 The Stats tab provides statistical information about the series.  
 <img src="https://github.com/user-attachments/assets/ad316b20-5eac-4dff-b014-436ac32ba184" width=600 />
 
