@@ -203,7 +203,7 @@ The code behind these features is based on the work and original code developed 
 <img src="https://github.com/user-attachments/assets/769a0144-8098-4ddb-a448-e90700be2db1" width=400 />
 
 ### Filter smoothing average
-<img src="https://github.com/user-attachments/assets/0e1baa63-362a-4d7c-9605-0d8f1ac2c1d3" width=800 />
+<img src="https://github.com/user-attachments/assets/8f112d26-fe19-4613-8175-df8aff73ccf4" width=800 />
 
 You can define a filter using a centered moving average, based on a convolution.  
 The moving average is calculated as:  
@@ -221,7 +221,7 @@ Once you're satisfied:
 * The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Process menu.
 
 ### Sampling
-<img src="https://github.com/user-attachments/assets/03c47d04-eecf-4c5c-83f1-13f64fb324ac" width=600 />
+<img src="https://github.com/user-attachments/assets/a1adb1b3-713e-4e19-a59e-152719e3327c" width=600 />
 
 This window allows you to resample a dataset either using a regular step or based on the X-values of another series.  
 You can choose between different types of interpolation methods:
@@ -239,7 +239,7 @@ You can choose between different types of interpolation methods:
 When the **'Integration'** option is disabled, the time series is resampled by directly interpolating values at the specified sampling points. This interpolation uses the selected method (`'nearest'`, `'zero'`, `'linear'`, `'quadratic'`, `'cubic'`, etc.) and fills missing data in both directions. This approach is efficient and well suited for pointwise resampling where a direct value estimate at each sampling position is desired.
 
 #### Integrated Sampling
-<img src="https://github.com/user-attachments/assets/779ad12e-f848-4385-8704-e9ab1060c5c8" width=600 />
+<img src="https://github.com/user-attachments/assets/16a4df05-8e76-49b4-9d17-9026d49edd01" width=600 />
 
 When the **'Integration'** option is enabled, resampling is performed by averaging the values of the curve over intervals defined between midpoints of consecutive sampling points. The underlying curve is modeled as a continuous function using `scipy.interpolate.interp1d`, and numerical integration is performed on each interval using **fixed-point Gaussian quadrature** (`fixed_quad`). This technique yields smoothed values that reflect the area under the curve, making it more suitable for low-resolution sampling or analyses focused on cumulative or average behavior. The boundaries of each integration interval are visually indicated by dashed vertical lines on the plot.
 
