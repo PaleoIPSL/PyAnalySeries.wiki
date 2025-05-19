@@ -186,13 +186,13 @@ When importing pointers, missing values are not allowed.
 During import, the X values (index) do not need to be ordered. However, plots will always display the series using an increasing index.
 
 ### Random serie
-<img src="https://github.com/user-attachments/assets/5076bf52-7493-4896-9b8c-91154db7c3a9" width=800 />
+<img src="https://github.com/user-attachments/assets/b0ee7ed9-fdc3-4952-9041-a1dbeec958c1" width=800 />
 
 This menu opens a window to generate a serie with random values. You can control the X-axis excursion, the number of points, and the Y-axis range.  
 This window is primarily intended for demonstration purposes, along with the associated class (resources/defineRandomWindow.py).
 
 ### Insolation / Astronomical serie
-<img src="https://github.com/user-attachments/assets/ec6642c0-0835-43f5-964b-69efa82620c9" width=800 />
+<img src="https://github.com/user-attachments/assets/0e5171aa-b598-4e86-adf7-fe627e4aec9f" width=800 />
 
 This menu opens a window for generating time series based on astronomical parameters and insolation quantities.  
 Different types of astronomical solutions are available, each with its own range of validity. Some insolation quantities are only available for specific solution types.  
