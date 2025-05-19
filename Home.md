@@ -165,7 +165,7 @@ The horizontal axis can be linked or kept independent using the 'Shared horizont
 <img src="https://github.com/user-attachments/assets/96ebb602-e891-4503-b0c6-ed3b22722408" width=400 />
 
 ### Import data
-<img src="https://github.com/user-attachments/assets/674a5fc7-dd33-4ff2-95cf-096b36b50e5e" width=600 />
+<img src="https://github.com/user-attachments/assets/e5496f7a-ca14-4f65-a989-abcf2de0b416" width=600 />
 
 Use this menu to open a window for importing series or pointers for interpolation.
 1. Copy the columns including the column names from a spreadsheet using the clipboard with a Ctrl+C.
