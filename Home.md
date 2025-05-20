@@ -295,7 +295,7 @@ Once you have defined a FILTER, a SAMPLING, or an INTERPOLATION, you can reuse i
 To do this, select the series and the process to apply.  
 The transformed series will appear below the original ones.
 
-<img src="https://github.com/user-attachments/assets/d5a10933-e813-4b6a-a118-8a167d995d84" width=800 />
+<img src="https://github.com/user-attachments/assets/369947bf-1bb1-4947-82ee-5bb2f003165f" width=800 />
 
 ****
 ## Help
