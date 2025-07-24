@@ -221,7 +221,7 @@ Once you're satisfied:
 * The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Process menu.
 
 ### Sampling
-<img src="https://github.com/user-attachments/assets/a1adb1b3-713e-4e19-a59e-152719e3327c" width=600 />
+<img src="https://github.com/user-attachments/assets/485f6dbf-af74-489a-85f4-84dceedff758" width=600 />
 
 This window allows you to resample a dataset either using a regular step or based on the X-values of another series.  
 You can choose between different types of interpolation methods:
