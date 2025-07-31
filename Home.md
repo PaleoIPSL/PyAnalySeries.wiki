@@ -309,5 +309,5 @@ This menu displays the different people involved in this project:
 
 ****
 # Export figures
-You can export the figures as PDF or PNG by clicking on a plot, which will display the option "Save plot as PNG or PDF".
+You can export the figures as PDF or PNG by right clicking on a plot, which will display the option "Save plot as PNG or PDF".
 You can then easily edit the PDF using software like Inkscape (https://inkscape.org/), which allows you, for example, to modify the plot labels (size, font, etc.).
