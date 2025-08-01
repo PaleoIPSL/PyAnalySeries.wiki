@@ -19,46 +19,46 @@ The steps are as follows:
 - The first 3 series are now successfully imported into PyAnalySeries.  
   <img width="50%" alt="B" src="https://github.com/user-attachments/assets/0105ff6c-673e-40d5-8be5-7a9a43a2e2af" />
 
-- Rename the worksheet as your convinience. Here `m̀yWS.xslx`
+- Rename the worksheet as your convenience. Here: `myWS.xlsx`
 
 - Repeat this process for the other measurements using the **X, Y1, Y2** format, ensuring the corresponding columns are selected.  
-  No need to erase the Import data window, just paste with `Ctrl + V`, the new clipboard content.   
+  No need to erase the Import Data window; just paste the new clipboard content using `Ctrl + V`.  
   <img width="50%" alt="2" src="https://github.com/user-attachments/assets/8b6cc530-1953-49a8-bf4d-2182e83c4897" />  
   <img width="50%" alt="3" src="https://github.com/user-attachments/assets/606374bd-0192-4042-858d-a705c1350046" />
 
 - You should now have all the series to continue your work.  
   <img width="50%" alt="E" src="https://github.com/user-attachments/assets/bacdf651-b5ef-4313-9d72-62b3799409de" />
 
- - Save the worksheet with a `Ctrl + S`
+- Save the worksheet using `Ctrl + S`
 
 
 ## Visualization
 
-- Explore the different type of displaying modes. Display Single, Display Together, Display Stacked
+- Explore the different display modes: **Display Single**, **Display Together**, and **Display Stacked**  
   <img width="50%" alt="F" src="https://github.com/user-attachments/assets/04e9f436-35b5-41c1-a7ab-a53e55ca2449" />
 
-- Learn how to pan and zoom on a plot and specifically on an axis horizontal or vertical. Learn how to reset the range on an axis or the plot. Here are a recall of interactions:  
+- Learn how to pan and zoom on a plot, both horizontally and vertically. Learn how to reset axis ranges or the entire view.  
+  Here is a summary of interactions:
 
-| Interaction           | Area             | Action / Shortcut       |
-|-----------------------|------------------|--------------------------|
-| Zoom                  | Axis & Plot      | Mouse scroll (up/down)  |
-| Pan                   | Axis & Plot      | Click + drag            |
-| Reset view (auto range) | Axis & Plot   | Press **A**             | 
+| Interaction             | Area             | Action / Shortcut       |
+|-------------------------|------------------|--------------------------|
+| Zoom                    | Axis & Plot      | Mouse scroll (up/down)  |
+| Pan                     | Axis & Plot      | Click + drag            |
+| Reset view (auto range) | Axis & Plot      | Press **A**             |
 
-- Have a look on the `Stats` tab when you display a serie  
+- Refer to the `Stats` tab when displaying a series  
   <img width="50%" alt="G" src="https://github.com/user-attachments/assets/0256c38f-87ca-4677-867b-6d41afa36465" />
 
-- Change colors and orientation if needed
+- Change colors and orientation as needed.
 
-- Add units or rename axis if needed
+- Add units or rename axes if necessary.
+
 
 ## Define an Interpolation
 
 ## Apply the Interpolation
 
 
-## Final WorkSheet
+## Final Worksheet
 
-You will find here the [final worksheet](https://github.com/PaleoIPSL/PyAnalySeries/blob/main/tutorial_01/WS_DP849_DP846.xlsx).
-
-
+You can find the [final worksheet](https://github.com/PaleoIPSL/PyAnalySeries/blob/main/tutorial_01/WS_DP849_DP846.xlsx) here.
