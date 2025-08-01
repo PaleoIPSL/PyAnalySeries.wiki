@@ -40,11 +40,11 @@ The steps are as follows:
 - Learn how to pan and zoom on a plot, both horizontally and vertically. Learn how to reset axis ranges or the entire view.  
   Here is a summary of interactions:
 
-| Interaction             | Area             | Action / Shortcut       |
-|-------------------------|------------------|--------------------------|
-| Zoom                    | Axis & Plot      | Mouse scroll (up/down)  |
-| Pan                     | Axis & Plot      | Click + drag            |
-| Reset view (auto range) | Axis & Plot      | Press **A**             |
+  | Interaction             | Area             | Action / Shortcut       |  
+  |-------------------------|------------------|--------------------------|
+  | Zoom                    | Axis & Plot      | Mouse scroll (up/down)  |
+  | Pan                     | Axis & Plot      | Click + drag            |
+  | Reset view (auto range) | Axis & Plot      | Press **A**             |
 
 - Refer to the `Stats` tab when displaying a series  
   <img width="50%" alt="G" src="https://github.com/user-attachments/assets/0256c38f-87ca-4677-867b-6d41afa36465" />
@@ -56,8 +56,14 @@ The steps are as follows:
 
 ## Define an Interpolation
 
+To be detailled  
+
+<img width="50%" alt="J" src="https://github.com/user-attachments/assets/7becfb3c-89c9-4ee2-9147-c6f9f5250fee" />
+
+
 ## Apply the Interpolation
 
+To be detailled 
 
 ## Final Worksheet
 
