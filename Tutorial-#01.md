@@ -22,30 +22,43 @@ The steps are as follows:
 - Rename the worksheet as your convinience. Here `m̀yWS.xslx`
 
 - Repeat this process for the other measurements using the **X, Y1, Y2** format, ensuring the corresponding columns are selected.  
+  No need to erase the Import data window, just paste with `Ctrl + V`, the new clipboard content.   
   <img width="50%" alt="2" src="https://github.com/user-attachments/assets/8b6cc530-1953-49a8-bf4d-2182e83c4897" />  
   <img width="50%" alt="3" src="https://github.com/user-attachments/assets/606374bd-0192-4042-858d-a705c1350046" />
 
-- You should now have all the series to continue your work.
-<img width="50%" alt="E" src="https://github.com/user-attachments/assets/bacdf651-b5ef-4313-9d72-62b3799409de" />
+- You should now have all the series to continue your work.  
+  <img width="50%" alt="E" src="https://github.com/user-attachments/assets/bacdf651-b5ef-4313-9d72-62b3799409de" />
 
  - Save the worksheet with a `Ctrl + S`
 
 
 ## Visualization
 
-- Take some time to display the different series
-<img width="50%" alt="F" src="https://github.com/user-attachments/assets/04e9f436-35b5-41c1-a7ab-a53e55ca2449" />
+- Explore the different type of displaying modes. Display Single, Display Together, Display Stacked
+  <img width="50%" alt="F" src="https://github.com/user-attachments/assets/04e9f436-35b5-41c1-a7ab-a53e55ca2449" />
 
-- Have a look on the `Stats` tab when you display a serie
-<img width="50%" alt="G" src="https://github.com/user-attachments/assets/0256c38f-87ca-4677-867b-6d41afa36465" />
+- Learn how to pan and zoom on a plot and specifically on an axis horizontal or vertical. Learn how to reset the range on an axis or the plot. Here are a recall of interactions:  
+
+| Interaction           | Area             | Action / Shortcut       |
+|-----------------------|------------------|--------------------------|
+| Zoom                  | Axis & Plot      | Mouse scroll (up/down)  |
+| Pan                   | Axis & Plot      | Click + drag            |
+| Reset view (auto range) | Axis & Plot   | Press **A**             | 
+
+- Have a look on the `Stats` tab when you display a serie  
+  <img width="50%" alt="G" src="https://github.com/user-attachments/assets/0256c38f-87ca-4677-867b-6d41afa36465" />
 
 - Change colors and orientation if needed
 
-- Explore the different type of displaying modes. Display Single, Display Together, Display Stacked
+- Add units or rename axis if needed
 
 ## Define an Interpolation
 
 ## Apply the Interpolation
 
+
+## Final WorkSheet
+
+You will find from the final worksheet.
 
 
