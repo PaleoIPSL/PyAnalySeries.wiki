@@ -1,1 +1,51 @@
-coming soon
+Here is a tutorial outlining the steps from data import to interpolation definition and its application.  
+The steps are as follows:
+
+## Data Import
+
+- Open the file `tutorial_01/data_DP849_DP846.xlsx` using a spreadsheet application.
+
+- Launch **PyAnalySeries** and open the **Create / Import Data** menu.
+
+- In the spreadsheet, select the range of cells to copy. Be sure to include the column headers.  
+  Use `Ctrl + Shift + ↓` to select all rows, then copy the selection with `Ctrl + C`.  
+  <img width="50%" src="https://github.com/user-attachments/assets/d0b3b93a-01d1-4ec9-a742-29c47131d858" />
+  
+- In the **Import Data** window of PyAnalySeries, paste the content from the clipboard using `Ctrl + V`.  
+  <img width="50%" alt="1 5" src="https://github.com/user-attachments/assets/ab7b8648-b90c-4bf7-8eba-8b9471ce73df" />
+ 
+- Click on **Import series**.
+
+- The first 3 series are now successfully imported into PyAnalySeries.  
+  <img width="50%" alt="B" src="https://github.com/user-attachments/assets/0105ff6c-673e-40d5-8be5-7a9a43a2e2af" />
+
+- Rename the worksheet as your convinience. Here `m̀yWS.xslx`
+
+- Repeat this process for the other measurements using the **X, Y1, Y2** format, ensuring the corresponding columns are selected.  
+  <img width="50%" alt="2" src="https://github.com/user-attachments/assets/8b6cc530-1953-49a8-bf4d-2182e83c4897" />  
+  <img width="50%" alt="3" src="https://github.com/user-attachments/assets/606374bd-0192-4042-858d-a705c1350046" />
+
+- You should now have all the series to continue your work.
+<img width="50%" alt="E" src="https://github.com/user-attachments/assets/bacdf651-b5ef-4313-9d72-62b3799409de" />
+
+ - Save the worksheet with a `Ctrl + S`
+
+
+## Visualization
+
+- Take some time to display the different series
+<img width="50%" alt="F" src="https://github.com/user-attachments/assets/04e9f436-35b5-41c1-a7ab-a53e55ca2449" />
+
+- Have a look on the `Stats` tab when you display a serie
+<img width="50%" alt="G" src="https://github.com/user-attachments/assets/0256c38f-87ca-4677-867b-6d41afa36465" />
+
+- Change colors and orientation if needed
+
+- Explore the different type of displaying modes. Display Single, Display Together, Display Stacked
+
+## Define an Interpolation
+
+## Apply the Interpolation
+
+
+
