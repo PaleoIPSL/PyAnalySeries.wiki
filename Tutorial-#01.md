@@ -1,5 +1,13 @@
-Here is a tutorial outlining the steps from data import to interpolation definition and its application.  
-The steps are as follows:
+Here is a tutorial outlining a real work and detail the different steps from data import to interpolation definition and its application.  
+Data come from the Ocean Drilling Program (ODP).
+
+```mermaid
+graph LR
+    A["Import data ODP849 and ODP846"] --> B["Define Interpolation from depth ODP846 to depth ODP846"] --> C["Apply Interpolation to depth ODP846 series"]
+    D["Define Interpolation from depth ODP849 to Age"] --> E["Apply Interpolation to all depth ODP849 series"]
+```
+
+Let's detail the different steps.
 
 ## Data Import
 
