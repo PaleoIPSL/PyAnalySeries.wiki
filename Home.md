@@ -134,7 +134,7 @@ If needed, you can copy the serie values using Ctrl+C (or Cmd+C on Mac) to the c
 The Stats tab provides statistical information about the series.  
 <img src="https://github.com/user-attachments/assets/ad316b20-5eac-4dff-b014-436ac32ba184" width=600 />
 
-From the Info tab, you can read the hostory and write some text as comment.
+From the Info tab, you can read the history and write some text as comment.
 
 #### Together
 
