@@ -10,7 +10,7 @@ PyAnalySeries Reimagined: A Legacy Tool Reborn
 It is designed as a modern continuation of the <a href="https://github.com/PaleoIPSL/AnalySeries" target="_blank">**AnalySeries**</a>, the original application on MacOS, aiming to reproduce its core functionalities within a more robust and portable Python environment.  
 Special attention has been given to **ergonomics**, emphasizing **simplicity** and **clarity**, while offering intuitive interactivity such as **zooming**, **panning**, and **scrolling**, with **linked or independent axis**.  
 The core design follows a **"Define then Apply"** workflow for data processing operations such as **filtering**, **sampling**, and **interpolation**.  
-Documents are read and saved in an **open format** spreadsheet (xlsx) with **multiple worksheets** for organization. It is also possible to import series or pointers directly from the **clipboard**, following a simple **copy (Ctrl+C)** operation from an external spreadsheet.  
+Documents are read and saved in an **open format** spreadsheet (xlsx) with **multiple worksheets** for organization. It is also possible to import series or pointers directly from the **clipboard**, following a simple **copy (Ctrl+C)** and **paste (Ctrl+V)** operation from an external spreadsheet.  
 The application leverages **robust, well-tested modules** for interpolation, notably **SciPy**, and features an **interactive interface** for defining **interpolation pointers** (formerly known as *Linage* and *Splinage*), allowing for **precise placement and manipulation**—either directly on data points or independently.  
 
 Based on:
@@ -87,6 +87,13 @@ Within a single worksheet, you can also reorganize an item by dragging it with t
 | Copy          | Ctrl + C               | ⌘ (Cmd) + C            |
 | Paste         | Ctrl + V               | ⌘ (Cmd) + V            |
 | Cut           | Ctrl + X               | ⌘ (Cmd) + X            |
+
+You can assign a name to the series or the treatment by clicking on the Name column section.  
+<img src="https://github.com/user-attachments/assets/cb5713da-31e8-4ec8-9d5d-cf617675a0cb" width=800 />
+
+You can also add a comment using Display and the Info tab.  
+<img src="https://github.com/user-attachments/assets/f2ca33bc-53bd-4a07-a5b0-2a3fd93a1898" width=800 />
+
 
 ### Display
 
