@@ -89,7 +89,8 @@ Within a single worksheet, you can also reorganize an item by dragging it with t
 | Cut           | Ctrl + X               | ⌘ (Cmd) + X            |
 
 You can assign a name to the series or the treatment by clicking on the Name column section.  
-<img src="https://github.com/user-attachments/assets/cb5713da-31e8-4ec8-9d5d-cf617675a0cb" width=800 />
+<img src="https://github.com/user-attachments/assets/cb5713da-31e8-4ec8-9d5d-cf617675a0cb" width=800 />  
+Names in columns 'X' and 'Y' can also be changed.
 
 Note, that you can also add a comment using Display and the Info tab.  
 <img src="https://github.com/user-attachments/assets/f2ca33bc-53bd-4a07-a5b0-2a3fd93a1898" width=800 />
