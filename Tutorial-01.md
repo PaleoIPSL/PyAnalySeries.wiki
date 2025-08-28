@@ -3,8 +3,8 @@ Data come from the Ocean Drilling Program (ODP).
 
 ```mermaid
 graph LR
-    A["Import data ODP849, ODP846, Age scale"] --> B["Define Interpolation from depth ODP846 to depth ODP849"] --> C["Apply Interpolation to depth ODP846 series"]
-    D["Define Interpolation from depth ODP849 to Age"] --> E["Apply Interpolation to all depth ODP849 series"]
+    A["Import data ODP849, ODP846, Age LR04 scale"] --> B["Define Interpolation from depth ODP846 to depth ODP849"] --> C["Apply Interpolation to depth ODP846 series"]
+    D["Define Interpolation from depth ODP849 to Age LR04 scale"] --> E["Apply Interpolation to all depth ODP849 series"]
 ```
 
 Let's detail the different steps.
