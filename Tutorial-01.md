@@ -59,7 +59,7 @@ Let's detail the different steps.
 - Save the worksheet using `Ctrl + S`
 
 
-## Visualization
+### Visualization
 
 - Explore the different display modes: **Display Single**, **Display Together**, and **Display Stacked**  
   <img width="50%" alt="F" src="https://github.com/user-attachments/assets/04e9f436-35b5-41c1-a7ab-a53e55ca2449" />
@@ -78,20 +78,23 @@ Let's detail the different steps.
 
 - Change colors and orientation as needed.
 
-- Add units or rename axes if necessary.
+- Add units or rename axes if needed by clicking in the corresponding column (Name, X, Y).
 
-
-## Define an Interpolation
+## Define the Interpolation to δ18O from ODP849
 
 To be detailled  
 
 <img width="50%" alt="J" src="https://github.com/user-attachments/assets/7becfb3c-89c9-4ee2-9147-c6f9f5250fee" />
 
-
-## Apply the Interpolation
+### Apply the Interpolation
 
 To be detailled
 
+## Define the Interpolation to Age Probstack scale
+
+### Apply the Interpolation
+
+To be detailled
 
 ## Final Worksheet
 
