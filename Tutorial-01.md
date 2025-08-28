@@ -7,8 +7,15 @@ graph LR
     D["Define Interpolation from depth ODP849 to Age Probstack scale"] --> E["Apply Interpolation to all depth ODP849 series and ODP846 interpolated series to ODP849"]
 ```
 
+Strategie
+* interpoler les grandeurs mesurées entre elles (solide et à faire une seule fois)
+* appliquer aux series qu'on souhaite
+* puis interpoler vers le modèle d'age qui pourra eventuelement changer (par exemple LR04 puis Probstack).
+
 Correlating 2 archives with PyAnalySeries, you can take advantage of interpolating at the same time different records of those archives.
 In the present example, both D180 and D13C are interpolated at the same.  
+
+Interpoler entre les grandeurs dans un premier temps permet de faire face à l'etape ulterieure d'interpolation vers le modele d'age, qui pourrait changer.  
 
 
 Let's detail the different steps.
@@ -72,10 +79,17 @@ To be detailled
 
 <img width="50%" alt="J" src="https://github.com/user-attachments/assets/7becfb3c-89c9-4ee2-9147-c6f9f5250fee" />
 
+Detailler la bascule entre d018 et D13C. 
+
 
 ## Apply the Interpolation
 
-To be detailled 
+To be detailled
+
+recommendation de prendre en compte les transitions (donc pas en mode point).
+On peut faire cette étape en plusieurs intérations en reselectionnant l'INTERPOLATION et les items utiles.
+
+
 
 ## Final Worksheet
 
