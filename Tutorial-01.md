@@ -1,4 +1,4 @@
-### Intro
+## Intro
 
 Here is a tutorial outlining a real work that details the different phases from data import to interpolation definition and its application.  
 Data come from the Ocean Drilling Program (ODP).  
@@ -28,7 +28,7 @@ D["Define Interpolation from depth ODP849 to Age Probstack scale"] --> E["Apply 
 
 Let's detail the different steps.
 
-### Data Import
+## Data Import
 
 - Open the file `tutorial_01/data_DP849_DP846.xlsx` using a spreadsheet application.
 
@@ -87,18 +87,12 @@ To be detailled
 
 <img width="50%" alt="J" src="https://github.com/user-attachments/assets/7becfb3c-89c9-4ee2-9147-c6f9f5250fee" />
 
-Detailler la bascule entre d018 et D13C. 
 
-
-### Apply the Interpolation
+## Apply the Interpolation
 
 To be detailled
 
-recommendation de prendre en compte les transitions (donc pas en mode point).
-On peut faire cette étape en plusieurs intérations en reselectionnant l'INTERPOLATION et les items utiles.
 
-
-
-### Final Worksheet
+## Final Worksheet
 
 You can find the [final worksheet](https://github.com/PaleoIPSL/PyAnalySeries/blob/main/tutorial_01/WS_DP849_DP846.xlsx) here.
