@@ -1,6 +1,8 @@
 Here is a tutorial outlining a real work and detail the different steps from data import to interpolation definition and its application.  
 Data come from the Ocean Drilling Program (ODP).
 
+-- Prepared by Elisabeth Michel (LSCE)
+
 ```mermaid
 graph LR
     A["Import data ODP849, ODP846, Age Probstack scale"] --> B["Define Interpolation from depth ODP846 to depth ODP849"] --> C["Apply Interpolation to depth ODP846 series"]
