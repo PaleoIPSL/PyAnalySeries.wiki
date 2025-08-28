@@ -7,6 +7,10 @@ graph LR
     D["Define Interpolation from depth ODP849 to Age Probstack scale"] --> E["Apply Interpolation to all depth ODP849 series and ODP846 interpolated series to ODP849"]
 ```
 
+Correlating 2 archives with PyAnalySeries, you can take advantage of interpolating at the same time different records of those archives.
+In the present example, both D180 and D13C are interpolated at the same.  
+
+
 Let's detail the different steps.
 
 ## Data Import
