@@ -11,7 +11,7 @@ flowchart LR
 A["Import data ODP849, ODP846, Age Probstack scale as series"]
 ```
 
-* In a second phase, we interpolate several series to a chosen reference series, here δ18O from ODP849. With PyAnalySeries, multiple series can be interpolated simultaneously, allowing you to switch between δ13C and δ18O from ODP846, and δ13C from ODP849, in order to define the most consistent interpolation to the reference. When defining pointers, i.e. the connections between series, it is preferable in our case to consider transitions rather than individual data points. Once the interpolation is defined, it can be applied to all series of interest that have not yet been interpolated. At the end of this phase, δ13C and δ18O from ODP846 should be interpolated to the horizontal axis of δ18O from ODP849.
+* In a second phase, we interpolate several series to a horizontal axis of a reference serie, here δ18O from ODP849. With PyAnalySeries, multiple series can be interpolated simultaneously, allowing you to switch between δ13C and δ18O from ODP846, and δ13C from ODP849, in order to define the most consistent interpolation to the reference. When defining pointers, i.e. the connections between series, it is preferable in our case to consider transitions rather than individual data points. Once the interpolation is defined, it can be applied to all series of interest that have not yet been interpolated. At the end of this phase, δ13C and δ18O from ODP846 should be interpolated to the horizontal axis of δ18O from ODP849.
 
 
 ```mermaid
