@@ -80,7 +80,7 @@ Let's detail the different steps.
 
 - Add units or rename axes if needed by clicking in the corresponding column (Name, X, Y).
 
-## Define the Interpolation to horizontal axis of δ18O from ODP849
+## Define the Interpolation to depth ODP849
 
 Select all series that are appropriate for defining the interpolation. The order of the selected series will determine the order of display in the combo box.  
 <img width="50%" src="https://github.com/user-attachments/assets/ae9f04a2-dfb4-4e1a-81cd-c94f98e565fb" />
@@ -93,13 +93,16 @@ Then switch to δ13C from ODP849 and ODP846.
 
 ### Apply the Interpolation
 
-To be detailled
+You can save the interpolation and apply it to the currently selected disordered series. This may result in duplicated interpolation items, which can be removed with Ctrl+X.
+
+You can also apply an interpolation that has already been saved: simply select the series you want to interpolate and apply the chosen interpolation.  
+<img width="50%" src="https://github.com/user-attachments/assets/8d2beb4c-682d-4e71-a989-cba4b11bba7d" /> 
 
 ## Define the Interpolation to Age Probstack scale
 
 ### Apply the Interpolation
 
-To be detailled
+Once 
 
 ## Final Worksheet
 
