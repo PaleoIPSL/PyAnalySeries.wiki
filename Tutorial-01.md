@@ -115,4 +115,4 @@ You should have items as in the following capture.
 
 ## Final Worksheet
 
-You can find the [final worksheet](https://github.com/PaleoIPSL/PyAnalySeries/blob/main/tutorial_01/WS_DP849_DP846.xlsx) here.
+You can download the [final worksheet](https://github.com/PaleoIPSL/PyAnalySeries/blob/main/tutorial_01/WS_DP849_DP846.xlsx) from here.
