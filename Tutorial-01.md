@@ -18,7 +18,7 @@ flowchart LR
 B["Define Interpolation from depth ODP846 to depth ODP849"] --> C["Apply defined Interpolation to depth ODP846 series"]
 ```
 
-* In this stage, we interpolate δ18O from ODP849 toward the Probstack age model. Then we apply the defined interpolation to all previously interpolated series to δ18O from ODP849.
+* In this stage, we define an interpolation from all series with a depth ODP849 to the Probstack age model. Then we apply the defined interpolation to all series with a depth ODP849 axis.
 
 ```mermaid
 flowchart LR
@@ -36,25 +36,25 @@ Let's detail the different steps.
 
 - In the spreadsheet, select the range of cells to copy. Be sure to include the column headers.  
   Use `Ctrl + Shift + ↓` to select all rows, then copy the selection with `Ctrl + C`.  
-  <img width="50%" src="https://github.com/user-attachments/assets/d0b3b93a-01d1-4ec9-a742-29c47131d858" />
+  <img src="https://github.com/user-attachments/assets/d0b3b93a-01d1-4ec9-a742-29c47131d858" />
   
 - In the **Import Data** window of PyAnalySeries, paste the content from the clipboard using `Ctrl + V`.  
-  <img width="50%" alt="1 5" src="https://github.com/user-attachments/assets/ab7b8648-b90c-4bf7-8eba-8b9471ce73df" />
+  <img width="100%" alt="1 5" src="https://github.com/user-attachments/assets/ab7b8648-b90c-4bf7-8eba-8b9471ce73df" />
  
 - Click on **Import series**.
 
 - The first 3 series are now successfully imported into PyAnalySeries.  
-  <img width="50%" alt="B" src="https://github.com/user-attachments/assets/0105ff6c-673e-40d5-8be5-7a9a43a2e2af" />
+  <img src="https://github.com/user-attachments/assets/0105ff6c-673e-40d5-8be5-7a9a43a2e2af" />
 
 - Rename the worksheet as your convenience. Here: `myWS.xlsx`
 
 - Repeat this process for the other measurements using the **X, Y1, Y2** format, ensuring the corresponding columns are selected.  
   No need to erase the Import Data window; just paste the new clipboard content using `Ctrl + V`.  
-  <img width="50%" alt="2" src="https://github.com/user-attachments/assets/8b6cc530-1953-49a8-bf4d-2182e83c4897" />  
-  <img width="50%" alt="3" src="https://github.com/user-attachments/assets/606374bd-0192-4042-858d-a705c1350046" />
+  <img src="https://github.com/user-attachments/assets/8b6cc530-1953-49a8-bf4d-2182e83c4897" />  
+  <img src="https://github.com/user-attachments/assets/606374bd-0192-4042-858d-a705c1350046" />
 
 - You should now have all the series to continue your work.  
-  <img width="50%" alt="E" src="https://github.com/user-attachments/assets/bacdf651-b5ef-4313-9d72-62b3799409de" />
+  <img src="https://github.com/user-attachments/assets/bacdf651-b5ef-4313-9d72-62b3799409de" />
 
 - Save the worksheet using `Ctrl + S`
 
@@ -62,7 +62,7 @@ Let's detail the different steps.
 ### Visualization
 
 - Explore the different display modes: **Display Single**, **Display Together**, and **Display Stacked**  
-  <img width="50%" alt="F" src="https://github.com/user-attachments/assets/04e9f436-35b5-41c1-a7ab-a53e55ca2449" />
+  <img src="https://github.com/user-attachments/assets/04e9f436-35b5-41c1-a7ab-a53e55ca2449" />
 
 - Learn how to pan and zoom on a plot, both horizontally and vertically. Learn how to reset axis ranges or the entire view.  
   Here is a summary of interactions:
@@ -83,29 +83,34 @@ Let's detail the different steps.
 ## Define the Interpolation to depth ODP849
 
 Select all series that are appropriate for defining the interpolation. The order of the selected series will determine the order of display in the combo box.  
-<img width="50%" src="https://github.com/user-attachments/assets/ae9f04a2-dfb4-4e1a-81cd-c94f98e565fb" />
+<img src="https://github.com/user-attachments/assets/ae9f04a2-dfb4-4e1a-81cd-c94f98e565fb" />
 
 Here pointers defined with δ18O from ODP849 and ODP846.  
-<img width="50%" src="https://github.com/user-attachments/assets/e0c2f3e4-17b0-48dc-9cc7-c3c1e2ec0e26" />
+<img src="https://github.com/user-attachments/assets/e0c2f3e4-17b0-48dc-9cc7-c3c1e2ec0e26" />
 
 Then switch to δ13C from ODP849 and ODP846.  
-<img width="50%" src="https://github.com/user-attachments/assets/471eb4a7-cbd3-4231-b374-1ac74e26d13f" />
+<img src="https://github.com/user-attachments/assets/471eb4a7-cbd3-4231-b374-1ac74e26d13f" />
 
 ### Apply the Interpolation
 
 You can save the interpolation and apply it to the currently selected disordered series. This may result in duplicated interpolation items, which can be removed with Ctrl+X.
 
 You can also apply an interpolation that has already been saved. Simply select the series you want to interpolate and apply the chosen interpolation.  
-<img width="50%" src="https://github.com/user-attachments/assets/8d2beb4c-682d-4e71-a989-cba4b11bba7d" /> 
+<img src="https://github.com/user-attachments/assets/8d2beb4c-682d-4e71-a989-cba4b11bba7d" /> 
 
 At this stage, you should have δ13C and δ18O from ODP846 interpolated to the horizontal axis of ODP849 series.  
-<img width="50%" src="https://github.com/user-attachments/assets/4378e9a1-73ce-4435-b648-8b4c37634621" />
+<img src="https://github.com/user-attachments/assets/4378e9a1-73ce-4435-b648-8b4c37634621" />
 
 ## Define the Interpolation to Age Probstack scale
 
+Select all series with a depth ODP849 axis and the serie δ18O with the Age Probstack scale, and define pointers.  
+<img src="https://github.com/user-attachments/assets/ce932338-2b37-4118-9b9f-e6c1b9f10d5b" />
+
 ### Apply the Interpolation
 
-Once 
+Apply the previously defined interpolation to all series with a depth ODP849 axis.
+
+You should have all items as in the following capture.
 
 ## Final Worksheet
 
