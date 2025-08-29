@@ -39,8 +39,8 @@ Let's detail the different steps.
   <img src="https://github.com/user-attachments/assets/d0b3b93a-01d1-4ec9-a742-29c47131d858" />
   
 - In the **Import Data** window of PyAnalySeries, paste the content from the clipboard using `Ctrl + V`.  
-  <img width="100%" alt="1 5" src="https://github.com/user-attachments/assets/ab7b8648-b90c-4bf7-8eba-8b9471ce73df" />
- 
+  <img src="https://github.com/user-attachments/assets/d87cc066-ed5a-4656-a625-6eecf653cecc" />
+
 - Click on **Import series**.
 
 - The first 3 series are now successfully imported into PyAnalySeries.  
