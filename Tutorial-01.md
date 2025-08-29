@@ -108,9 +108,10 @@ Select all series with a depth ODP849 axis and the serie δ18O with the Age Prob
 
 ### Apply the Interpolation
 
-Apply the previously defined interpolation to all series with a depth ODP849 axis.
+Apply the previously defined interpolation to δ18O series with a depth ODP849 axis.
 
-You should have all items as in the following capture.
+You should have items as in the following capture.
+<img src="https://github.com/user-attachments/assets/7b63fa11-f3d2-49c3-bc6c-a89cab53653d" />
 
 ## Final Worksheet
 
