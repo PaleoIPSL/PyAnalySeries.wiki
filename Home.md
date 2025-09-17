@@ -38,7 +38,7 @@ We encourage you to actively contribute to the development or the documentation.
 
 The application can be launched from a command line or via a shortcut (see installation procedure)  
 The window that appears is organized as follows:  
-<img src="https://github.com/user-attachments/assets/2f843d5d-cbe4-4427-a72b-3bca148f1eed" width=800 />
+<img src="https://github.com/user-attachments/assets/a53cf22b-d263-497d-9adf-1ab7e7a7e735" width=800 />
 
 It features the menus File, Edit, Create, Process, Help, and About.  
 
