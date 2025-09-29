@@ -31,12 +31,13 @@ Do the the same with the XRF data.
 
 At this stage, you should have a worksheet (WS) as following:
 
-<img width="1420" height="655" alt="image" src="https://github.com/user-attachments/assets/2acdbb6e-56c0-4cd7-a294-02203e540dba" />
+<img alt="image" src="https://github.com/user-attachments/assets/2acdbb6e-56c0-4cd7-a294-02203e540dba" />
 
 You can plot individually the different series. You may also find convinient to plot them stacked, use 'Edit / Display Stacked'.
 Note that there is a limit of 8 series in the same window.
 
-![Uploading image.png…]()
+<img width="1143" height="1065" alt="image" src="https://github.com/user-attachments/assets/0169cf2d-c0e4-418c-8346-d11219cb0a44" />
+
 
 ## Define the Interpolation
 
