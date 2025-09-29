@@ -76,7 +76,7 @@ A confirmation prompt will appear before closing.
 
 ****
 ## Edit 
-<img src="https://github.com/user-attachments/assets/f55271a3-83de-43eb-aa57-ee1aaedd799e" width=400 />
+<img src="https://github.com/user-attachments/assets/b38802fd-1a5f-4472-858d-add59f53d945" width=400 />
 
 ### Cut - Copy - Paste
 
