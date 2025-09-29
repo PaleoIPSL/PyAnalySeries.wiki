@@ -174,7 +174,8 @@ The horizontal axis can be linked or kept independent using the 'Shared horizont
 <img src="https://github.com/user-attachments/assets/96ebb602-e891-4503-b0c6-ed3b22722408" width=400 />
 
 ### Import data
-<img src="https://github.com/user-attachments/assets/e5496f7a-ca14-4f65-a989-abcf2de0b416" width=600 />
+<img src="https://github.com/user-attachments/assets/754edd0d-a050-4396-a08e-5406a1c748b9" width=600 />
+
 
 Use this menu to open a window for importing series or pointers for interpolation.
 1. Copy the columns including the column names from a spreadsheet using the clipboard with a Ctrl+C.
@@ -195,7 +196,7 @@ When importing pointers, missing values are not allowed.
 During import, the X values (index) do not need to be ordered. However, plots will always display the series using an increasing index.
 
 ### Random serie
-<img src="https://github.com/user-attachments/assets/b0ee7ed9-fdc3-4952-9041-a1dbeec958c1" width=800 />
+<img src="https://github.com/user-attachments/assets/45f4cbe1-7982-448c-b1c2-7061390e3d8e" width=800 />
 
 This menu opens a window to generate a serie with random values. You can control the X-axis excursion, the number of points, and the Y-axis range.  
 This window is primarily intended for demonstration purposes, along with the associated class (resources/defineRandomWindow.py).
@@ -212,7 +213,7 @@ The code behind these features is based on the work and original code developed 
 <img src="https://github.com/user-attachments/assets/769a0144-8098-4ddb-a448-e90700be2db1" width=400 />
 
 ### Filter smoothing average
-<img src="https://github.com/user-attachments/assets/8f112d26-fe19-4613-8175-df8aff73ccf4" width=800 />
+<img src="https://github.com/user-attachments/assets/bb91be40-8d7e-4b8d-af44-f0d479099270" width=800 />
 
 You can define a filter using a centered moving average, based on a convolution.  
 The moving average is calculated as:  
