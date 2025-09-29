@@ -64,7 +64,7 @@ Worksheets can be removed from the application (right-click → Remove).
 Note that this does not delete the corresponding file from the filesystem.  
 You can also rename a worksheet — in this case, the associated file on the filesystem will be renamed accordingly.  
 Finally, the display order of worksheets can be adjusted using right-click → Up or Down.    
-<img src="https://github.com/user-attachments/assets/1e675f0b-1207-4997-818c-283405dfebd4" width=400 />
+<img src="https://github.com/user-attachments/assets/425d4522-0c6b-44f8-a983-08787f4d4e0d" width=400 />
 
 When a worksheet is modified and has not yet been saved to the filesystem, an asterisk * is displayed as a suffix to indicate unsaved changes.  
 You can press Ctrl+S to save the current worksheet with unsaved changes.  
@@ -230,7 +230,7 @@ Once you're satisfied:
 * The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Process menu.
 
 ### Sampling
-<img src="https://github.com/user-attachments/assets/485f6dbf-af74-489a-85f4-84dceedff758" width=600 />
+<img src="https://github.com/user-attachments/assets/8372baaf-2348-4d9d-ba2c-0db13e04268a" width=600 />
 
 This window allows you to resample a dataset either using a regular step or based on the X-values of another series.  
 You can choose between different types of interpolation methods:
@@ -248,7 +248,7 @@ You can choose between different types of interpolation methods:
 When the **'Integration'** option is disabled, the time series is resampled by directly interpolating values at the specified sampling points. This interpolation uses the selected method (`'nearest'`, `'zero'`, `'linear'`, `'quadratic'`, `'cubic'`, etc.) and fills missing data in both directions. This approach is efficient and well suited for pointwise resampling where a direct value estimate at each sampling position is desired.
 
 #### Integrated Sampling
-<img src="https://github.com/user-attachments/assets/67997d1b-6895-42ca-b760-c5c7ac959aab" width=600 />
+<img src="https://github.com/user-attachments/assets/73e1f858-933f-4f03-88a4-18ef2a840a57" width=600 />
 
 When the **'Integration'** option is enabled, resampling is performed by averaging the values of the curve over intervals defined between midpoints of consecutive sampling points. The underlying curve is modeled as a continuous function using `scipy.interpolate.interp1d`, and numerical integration is performed on each interval using **fixed-point Gaussian quadrature** (`fixed_quad`). This technique yields smoothed values that reflect the area under the curve, making it more suitable for low-resolution sampling or analyses focused on cumulative or average behavior. The boundaries of each integration interval are visually indicated by dashed vertical lines on the plot.
 
