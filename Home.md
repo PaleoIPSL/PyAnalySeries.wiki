@@ -76,7 +76,6 @@ A confirmation prompt will appear before closing.
 
 ****
 ## Edit 
-<img src="https://github.com/user-attachments/assets/b38802fd-1a5f-4472-858d-add59f53d945" width=400 />
 
 ### Cut - Copy - Paste
 
@@ -90,7 +89,7 @@ Within a single worksheet, you can also reorganize an item by dragging it with t
 | Cut           | Ctrl + X               | ⌘ (Cmd) + X            |
 
 You can assign a name to the series or the treatment by clicking on the Name column section.  
-<img src="https://github.com/user-attachments/assets/cb5713da-31e8-4ec8-9d5d-cf617675a0cb" width=800 />  
+<img src="https://github.com/user-attachments/assets/b38802fd-1a5f-4472-858d-add59f53d945" width=800 />  
 Names in columns 'X' and 'Y' can also be changed.
 
 Note, that you can also add a comment using Display and the Info tab.  
