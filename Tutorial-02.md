@@ -12,7 +12,7 @@ doi:10.5194/cp-10-843-2014
 
 ## Data Import
 
-Import Cibicides data (d180 and d13C) from GeoB3938-1_Data.xlsx
+Import Cibicides data (d180 and d13C) from the GeoB3938-1_Data.xlsx file in the sheetname '3938-1 data'. 
 
 <img width="679" height="685" alt="image" src="https://github.com/user-attachments/assets/b76c08a5-5a8c-47ba-a2b7-24d34919b051" />
 
@@ -43,7 +43,26 @@ Note that there is a limit of 8 series in the same window.
 
 ### Import pointers
 
-Now import 
+Import pointers (14c dates) from the GeoB3938-1_Data.xlsx file in the sheetname 'Dating Data'. 
+<img width="312" height="515" alt="image" src="https://github.com/user-attachments/assets/9cd86835-5ee9-4164-961e-e7f2a465ab59" />
+
+From the 'Import data' window of PyAnalySeries, import as pointers.  
+<img width="820" height="655" alt="image" src="https://github.com/user-attachments/assets/ff356c25-0840-4602-9668-275cf520049e" />
+
+Rename the Interpolation as '14C dates' and display the pointers imported.  
+<img width="820" height="604" alt="image" src="https://github.com/user-attachments/assets/6338bc96-720d-46a1-a995-f0c39d948956" />
+
+Now do the same with all pointers.  
+<img width="820" height="655" alt="image" src="https://github.com/user-attachments/assets/3d04ffe2-1b1b-4f12-9d23-2044263a44bf" />
+
+<img width="820" height="604" alt="image" src="https://github.com/user-attachments/assets/1c15d621-e8a5-4643-afde-632025c181e4" />
+
+
+
+
+
+
+
 
 ### Complete by adding more pointers
 
