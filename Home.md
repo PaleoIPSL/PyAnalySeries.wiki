@@ -55,7 +55,7 @@ Icon | Description
 
 ****
 ## File
-<img src="https://github.com/user-attachments/assets/d0ec65f2-e580-42f8-9b4c-9065b6cbedd7" width=400 />
+<img src="https://github.com/user-attachments/assets/3dcd5138-253f-4c0e-b067-de9a0a02dee6" width=400 />
 
 ### New - Open - Save
 
@@ -67,7 +67,8 @@ Finally, the display order of worksheets can be adjusted using right-click → U
 <img src="https://github.com/user-attachments/assets/1e675f0b-1207-4997-818c-283405dfebd4" width=400 />
 
 When a worksheet is modified and has not yet been saved to the filesystem, an asterisk * is displayed as a suffix to indicate unsaved changes.  
-You can press Ctrl+S to save any worksheets with unsaved changes.
+You can press Ctrl+S to save the current worksheet with unsaved changes.  
+You can also press Ctrl+Shift+S to save all unsaved worksheets. 
 
 ### Exit
 You can exit the application using this menu or the key 'Q' as shortcut.  
