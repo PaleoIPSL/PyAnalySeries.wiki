@@ -309,12 +309,12 @@ The transformed series will appear below the original ones.
 ****
 ## Help
 This menu displays the following help information:  
-<img src="https://github.com/user-attachments/assets/ec1452d2-8907-4249-b90d-129db7da8302" width=600 />
+<img src="https://github.com/user-attachments/assets/206a1a8c-b97a-4aed-9597-e409e8a310a8" width=600 />
 
 ****
 ## About
 This menu displays the different people involved in this project:  
-<img src="https://github.com/user-attachments/assets/755f9976-3845-4a9b-966a-9f912ffe94ad" width=600 />
+<img src="https://github.com/user-attachments/assets/502d65c6-eef4-4bbf-b929-53e5df0d9e3c" width=600 />
 
 ****
 # Export figures
