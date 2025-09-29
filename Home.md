@@ -253,7 +253,7 @@ When the **'Integration'** option is disabled, the time series is resampled by d
 When the **'Integration'** option is enabled, resampling is performed by averaging the values of the curve over intervals defined between midpoints of consecutive sampling points. The underlying curve is modeled as a continuous function using `scipy.interpolate.interp1d`, and numerical integration is performed on each interval using **fixed-point Gaussian quadrature** (`fixed_quad`). This technique yields smoothed values that reflect the area under the curve, making it more suitable for low-resolution sampling or analyses focused on cumulative or average behavior. The boundaries of each integration interval are visually indicated by dashed vertical lines on the plot.
 
 ### Interpolation
-<img src="https://github.com/user-attachments/assets/be3beb38-ab6b-4e16-9a32-7f9e0911e37b" width=800 />
+<img src="https://github.com/user-attachments/assets/c85fa54a-4132-4bd5-8076-87f0f0f34e9c" width=800 />
 
 **This menu opens a window that provides the core functionality of the application.**    
 In this window, you can interpolate two data series by interactively placing correspondence pointers along their X-values.  
@@ -281,16 +281,17 @@ When the interpolated curve is displayed (key 'z'), the interpolated X-axis appe
 
 The available interactions are listed in the table below  (also accessible from the Help menu):
 
-| Action                                                      | Description                                      |
-|-------------------------------------------------------------|--------------------------------------------------|
-| Hold `shift key` while left click on a curve                | Create or move a pointer                         |
-| Hold down `ctrl key` on a plot                              | Display points of the curve                      |
-| Hold down `ctrl key` on a plot while left click on a curve  | Create or move a pointer snapped to a data point |
-| Press `c key`                                               | Connect pointers                                 |
-| Hold down `x key` while left click on a connection          | Delete the connection; pointers remain           |
-| Press `u key`                                               | Undo last connection                             |
-| Press `X key`                                               | Delete all pointers and connections              |
-| Press `z key`                                               | Display/Hide interpolated curve                  |
+| Action                                                      | Description                                                   |
+|-------------------------------------------------------------|---------------------------------------------------------------|
+| Hold `shift key` while left click on a curve                | Create or move a pointer                                      |
+| Hold down `ctrl key` on a plot                              | Display points of the curve                                   |
+| Hold down `ctrl key` on a plot while left click on a curve  | Create or move a pointer snapped to a data point              |
+| Press `c key`                                               | Connect pointers                                              |
+| Hold down `x key` while left click on a connection          | Delete the connection; pointers remain                        |
+| Press `u key`                                               | Undo last connection                                          |
+| Press `X key`                                               | Delete all pointers and connections                           |
+| Press `z key`                                               | Display/Hide interpolated curve with distorded vertical range |
+| Press `Z key`                                               | Display/Hide interpolated curve with reference vertical range |                 |
 
 From the interpolation window (or Display INTERPOLATION window), you have access to two tabs: 'Pointers' and 'Pointers plot'.  
 The first tab displays the pointer coordinates (x, y) in a table spreadsheet format.  
