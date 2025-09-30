@@ -291,7 +291,7 @@ The available interactions are listed in the table below  (also accessible from 
 | Press `u key`                                               | Undo last connection                                          |
 | Press `X key`                                               | Delete all pointers and connections                           |
 | Press `z key`                                               | Display/Hide interpolated curve with distorded vertical range |
-| Press `Z key`                                               | Display/Hide interpolated curve with reference vertical range |                 |
+| Press `Z key`                                               | Display/Hide interpolated curve with reference vertical range |                 
 
 From the interpolation window (or Display INTERPOLATION window), you have access to two tabs: 'Pointers' and 'Pointers plot'.  
 The first tab displays the pointer coordinates (x, y) in a table spreadsheet format.  
@@ -305,7 +305,8 @@ Once you have defined a FILTER, a SAMPLING, or an INTERPOLATION, you can reuse i
 To do this, select the series and the process to apply.  
 The transformed series will appear below the original ones.
 
-<img src="https://github.com/user-attachments/assets/369947bf-1bb1-4947-82ee-5bb2f003165f" width=800 />
+<img src="https://github.com/user-attachments/assets/f740b599-10d4-443c-8130-197f3c222e73" width=800 />
+
 
 ****
 ## Help
