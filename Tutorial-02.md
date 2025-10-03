@@ -24,7 +24,7 @@ Open the Import data window from PyAnalySeries and paste the data. Then push 'Im
 Do the the same with the XRF data.  
 <img width="500" src="https://github.com/user-attachments/assets/d1997136-f4d6-4513-b2a5-c13db6c0921b" />
 
-<img width="800" src="https://github.com/user-attachments/assets/d8e1262c-a99a-4809-9058-7e784dc8ff97" />
+<img width="500" src="https://github.com/user-attachments/assets/d8e1262c-a99a-4809-9058-7e784dc8ff97" />
 
 ### Visual checkings
 
@@ -63,9 +63,9 @@ Rename the Interpolation as '14C dates' and display the pointers imported.
 
 
 As answer, you can import all pointers from the `tutorial_02/GeoB3938-1_Data.xlsx` file in the sheetname `Dating Data` and compare to the pointers you have defined.    
-<img width="800" src="https://github.com/user-attachments/assets/3d04ffe2-1b1b-4f12-9d23-2044263a44bf" />
+<img width="600" src="https://github.com/user-attachments/assets/3d04ffe2-1b1b-4f12-9d23-2044263a44bf" />
 
-<img width="800" src="https://github.com/user-attachments/assets/1c15d621-e8a5-4643-afde-632025c181e4" />
+<img width="600" src="https://github.com/user-attachments/assets/1c15d621-e8a5-4643-afde-632025c181e4" />
 
 ### Apply the Interpolation
 
