@@ -31,9 +31,24 @@ Do the the same with the XRF data.
 At this stage, you should have a worksheet (WS) as following :  
 <img alt="image" src="https://github.com/user-attachments/assets/2acdbb6e-56c0-4cd7-a294-02203e540dba" />
 
+Rename the worksheet with the name `WS_GeoB3938.xlsx`.
+
 You can plot individually the different series. You may also find convinient to plot them stacked, use 'Edit / Display Stacked'.
 Note that there is a limit of 8 series in the same window.  
 <img width="1143" height="1065" alt="image" src="https://github.com/user-attachments/assets/0169cf2d-c0e4-418c-8346-d11219cb0a44" />
+
+Import data from `tutorial_02/MD95-2042_Ref_Data.xlsx` as `WS_MD2042.xlsx` and `tutorial_02/LR04_Ref_Data.xlsx` as `WS_LR04.xslx`.
+
+Click on `Y axis inverted` for d18O quantities.
+
+You should now have PyAnalySeries as follows:
+<img src="https://github.com/user-attachments/assets/a38c9bf3-8e7c-45a2-99de-506a59441695" />
+
+
+
+
+
+
 
 
 ## Define the Interpolation
