@@ -1,6 +1,6 @@
 ## Intro
 
-Here is a tutorial outlining the workflow from data import to defining and applying interpolation from data import to interpolation definition and its application.  
+Here is a tutorial outlining the workflow from data import to defining and applying interpolation.  
 The data originate from the Ocean Drilling Program (ODP).  
 
  -- _Prepared by Elisabeth Michel (LSCE)_
