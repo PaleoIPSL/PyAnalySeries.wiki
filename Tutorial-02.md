@@ -60,7 +60,19 @@ Rename the Interpolation as '14C dates' and display the pointers imported.
 
 ### Complete by adding more pointers
 
+Now select `14C dates` and series that can be compared to set new matching between pics or transitions. They will define pointers and be used to define the interpolation function.
 
+<img width="800" src="https://github.com/user-attachments/assets/c9363ad0-95f3-4522-9a20-032a2bf82614" />
+
+Try to define new pointers using :
+ * the d18O Cib as the reference serie and the d18O from MD95-2042 as the distorded serie  
+<img width="800" src="https://github.com/user-attachments/assets/7737a00d-28e7-4019-a24b-9f75ef91264a" />
+
+ * the d13C Cib as the reference and the d13C from MD95-2042 as the distorded serie  
+<img width="800" src="https://github.com/user-attachments/assets/c02ce89d-2e47-4408-a10d-468ed604f7a1" />
+
+ * and finally as the d18O Cib avec le d18O de LR04.  
+<img width="800" src="https://github.com/user-attachments/assets/973c1870-7b45-46bf-b95a-272bb22ae17f" />
 
 As answer, you can import all pointers from the `tutorial_02/GeoB3938-1_Data.xlsx` file in the sheetname `Dating Data` and compare to the pointers you have defined.    
 <img width="600" src="https://github.com/user-attachments/assets/3d04ffe2-1b1b-4f12-9d23-2044263a44bf" />
