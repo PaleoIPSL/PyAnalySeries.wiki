@@ -1,24 +1,24 @@
 ## Intro
 
-Here is a tutorial outlining a work that details the different stages from data import to interpolation definition and its application.  
-Data come from the Ocean Drilling Program (ODP).  
+Here is a tutorial outlining the workflow from data import to defining and applying interpolation from data import to interpolation definition and its application.  
+The data originate from the Ocean Drilling Program (ODP).  
 
  -- _Prepared by Elisabeth Michel (LSCE)_
 
-* As a first stage, we import the series from a spreadsheet file.
+* At the first stage, we import the series from a spreadsheet.
 ```mermaid
 flowchart LR
 A["Import data ODP849, ODP846, Age Probstack scale as series"]
 ```
 
-* In this stage, we interpolate series from ODP846 to the horizontal axis of series from ODP849. With PyAnalySeries, multiple series can be interpolated simultaneously, allowing you to switch between δ13C and δ18O from ODP846, and δ13C and δ18O from ODP849, in order to define the most consistent interpolation to the reference. When defining pointers, i.e. the connections between series, it is preferable in our case to consider transitions rather than individual data points. Once the interpolation is defined, it can be applied to all series of interest that have not yet been interpolated. At the end of this stage, δ13C and δ18O from ODP846 should be interpolated to the horizontal axis of ODP849 series.
+* In this stage, we interpolate series from ODP846 to the horizontal axis of series from ODP849. With PyAnalySeries, multiple series can be interpolated simultaneously, allowing switching between δ13C and δ18O from ODP846, and δ13C and δ18O from ODP849, to define the most consistent interpolation relative to the reference. When defining pointers, i.e. the connections between series, it is preferable in our case to consider transitions rather than individual data points. Once the interpolation is defined, it can be applied to all series of interest that have not yet been interpolated. At the end of this stage, δ13C and δ18O from ODP‑846 should be interpolated onto the horizontal axis of the ODP‑849 series.
 
 ```mermaid
 flowchart LR
 B["Define Interpolation from depth ODP846 to depth ODP849"] --> C["Apply defined Interpolation to depth ODP846 series"]
 ```
 
-* In this stage, we define an interpolation from all series with a depth ODP849 to the Probstack age model. Then we apply the defined interpolation to all series with a depth ODP849 axis.
+* Next, we define an interpolation from the depth axis of ODP‑849 to the Probstack age model. Then we apply that interpolation to all series using the ODP‑849 depth axis.
 
 ```mermaid
 flowchart LR
@@ -26,7 +26,7 @@ D["Define Interpolation from depth ODP849 to Age Probstack scale"] --> E["Apply 
 
 ```
 
-Let's detail the different steps.
+Let us detail each step below.
 
 ## Data Import
 
@@ -116,3 +116,4 @@ You should have items as in the following capture.
 ## Final Worksheet
 
 You can download the [final worksheet](https://github.com/PaleoIPSL/PyAnalySeries/blob/main/tutorial_01/WS_DP849_DP846.xlsx) from here.
+
