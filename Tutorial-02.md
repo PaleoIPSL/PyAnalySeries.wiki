@@ -87,8 +87,11 @@ Now you can apply the interpolation to the XRF series.
 and get all series interpolated.  
 <img width="800" src="https://github.com/user-attachments/assets/d20bb339-a85d-418a-af4a-d322b0faea63" />
 
-
 ## Visualization
+
+Select interpolated series and display them with `Edit / Display Stacked`.  
+<img width="800" src="https://github.com/user-attachments/assets/a360f46d-d089-40bd-8db1-5108b7580633" />
+
 
 ## Sampling vs Interpolation
 
