@@ -81,6 +81,13 @@ As answer, you can import all pointers from the `tutorial_02/GeoB3938-1_Data.xls
 
 ### Apply the Interpolation
 
+Now you can apply the interpolation to the XRF series.  
+<img width="800" src="https://github.com/user-attachments/assets/cfc7018b-71a1-405b-992b-fb6b79d27f0f" />
+
+and get all series interpolated.  
+<img width="800" src="https://github.com/user-attachments/assets/d20bb339-a85d-418a-af4a-d322b0faea63" />
+
+
 ## Visualization
 
 ## Sampling vs Interpolation
