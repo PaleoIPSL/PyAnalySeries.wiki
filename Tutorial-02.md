@@ -83,7 +83,7 @@ For comparison, you can import all pointers from `tutorial_02/GeoB3938-1_Data.xl
 
 <img width="600" src="https://github.com/user-attachments/assets/1c15d621-e8a5-4643-afde-632025c181e4" />
 
-### Apply the interpolation
+## Apply the interpolation
 
 Now apply the interpolation to the XRF series.  
 <img width="800" src="https://github.com/user-attachments/assets/cfc7018b-71a1-405b-992b-fb6b79d27f0f" />
