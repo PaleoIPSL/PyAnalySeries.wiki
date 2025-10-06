@@ -48,7 +48,7 @@ Click on **Y axis inverted** for δ18O series.
 You should now have PyAnalySeries displayed as follows:  
 <img width="800" src="https://github.com/user-attachments/assets/1cee71a2-1f8a-4ab0-9905-30df8dc84962" />
 
-## Define the Interpolation
+## Define the interpolation
 
 ### Import pointers
 
