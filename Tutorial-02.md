@@ -82,14 +82,15 @@ For comparison, you can import all pointers from `tutorial_02/GeoB3938-1_Data.xl
 <img width="600" src="https://github.com/user-attachments/assets/3d04ffe2-1b1b-4f12-9d23-2044263a44bf" />
 
 Here are the initial pointers and those created.  
-<img width="600" src="https://github.com/user-attachments/assets/9d52b8c7-f019-40ec-8b6e-6d4f4b28fa4a" /><img width="600" src="https://github.com/user-attachments/assets/d1e65d2e-dce1-41f1-ad32-6577c0d365c1" />
+<img width="600" src="https://github.com/user-attachments/assets/9d52b8c7-f019-40ec-8b6e-6d4f4b28fa4a" />  
+<img width="600" src="https://github.com/user-attachments/assets/d1e65d2e-dce1-41f1-ad32-6577c0d365c1" />
 
-Hold the `Ctrl` key to display the data points and position the pointer precisely, or place it on a transition rather than on an exact point.
+Place a pointer on a transition  
 <img width="600" src="https://github.com/user-attachments/assets/30020d2b-5f51-493c-8d6b-1a12beb6cea0" />  
+or hold the `Ctrl` key to display the data points and position the pointer precisely.  
 <img width="600" src="https://github.com/user-attachments/assets/7edcf9f4-2ddc-44c6-b06f-57f9f2427558" />
 
-
-Have a look to the final interpolation function and its gradient.
+Have a look to the final interpolation function and its gradient.  
 <img width="600" src="https://github.com/user-attachments/assets/1c15d621-e8a5-4643-afde-632025c181e4" />
 
 ## Apply the interpolation
