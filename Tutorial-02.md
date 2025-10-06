@@ -108,4 +108,11 @@ Select the interpolated series and display them with **Edit / Display Stacked**.
 
 ## Sampling vs Interpolation
 
-To be detailled.
+You can compare different approach to smooth the interpolated serie.
+By applying a moving average :
+<img width="800" src="https://github.com/user-attachments/assets/20e0af44-f235-4124-833c-e2adea1b65a0" />
+
+or by sampling with integration for example :
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/87ef3bf7-dc4d-422b-ae55-3dbcab398178" />
+
+
