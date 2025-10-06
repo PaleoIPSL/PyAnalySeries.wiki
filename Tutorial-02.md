@@ -10,7 +10,13 @@ doi:10.5194/cp-10-843-2014
 
 -- _Prepared by Aline Govin (LSCE)_
 
-## Data Import
+
+```mermaid
+flowchart LR
+A["Import data"] --> B["Define interpolation"] --> C["Apply interpolation"]
+```
+
+## Data import
 
 Import Cibicides data (δ18O and δ13C) from `tutorial_02/GeoB3938-1_Data.xlsx`, sheet `3938-1 data`.  
 <img width="500" src="https://github.com/user-attachments/assets/b76c08a5-5a8c-47ba-a2b7-24d34919b051" />
