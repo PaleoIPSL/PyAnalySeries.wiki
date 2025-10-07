@@ -90,6 +90,9 @@ Place a pointer on a transition
 or hold the `Ctrl` key to display the data points and position the pointer precisely.  
 <img width="600" src="https://github.com/user-attachments/assets/7edcf9f4-2ddc-44c6-b06f-57f9f2427558" />
 
+Here is an animated GIF showing the placement of two pointers.  
+<img width="800" src="https://github.com/user-attachments/assets/9e2c9806-26e2-4daf-a960-4a74bff21693" />
+
 Have a look to the final interpolation function and its gradient.  
 <img width="600" src="https://github.com/user-attachments/assets/1c15d621-e8a5-4643-afde-632025c181e4" />
 
