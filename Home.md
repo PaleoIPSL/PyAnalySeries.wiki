@@ -49,11 +49,10 @@ When you hover over the ID, a tooltip appears showing the history and the commen
 
 Icon | Description
 -- | --
-<img src="https://github.com/user-attachments/assets/2f225045-633f-4648-a589-04eb6ba3d09e" width=20 /> | Serie
-<img src="https://github.com/user-attachments/assets/96227677-c475-4aa7-8e77-9e8c6175079e" width=20 /> | Serie with replicated index points (X)
-<img src="https://github.com/user-attachments/assets/1a6ec6ec-067b-439d-b3a7-2e610b40a57e" width=20 /> | Filter
-<img src="https://github.com/user-attachments/assets/be50f3aa-019c-4ac4-ba18-2a92d135f21e" width=20 /> | Sample
-<img src="https://github.com/user-attachments/assets/5716d142-ac51-4763-8f39-05acc05889f9" width=20 /> | Interpolate
+<img width="20" alt="image" src="https://github.com/user-attachments/assets/699fbb90-bf0d-4469-ae2b-2239f7a7ac6b" /> | Series
+<img width="20" alt="image" src="https://github.com/user-attachments/assets/28464162-8f5a-45f3-a3ec-104f65fec6a3" /> | Series with replicated index points (X)
+<img width="20" alt="image" src="https://github.com/user-attachments/assets/53dca096-1aa0-41a8-a4f0-1d5a1231988e" /> | FILTER, SAMPLE, INTERPOLATE
+<img width="20" alt="image" src="https://github.com/user-attachments/assets/e86c47af-b50c-4378-80e3-511266f84c6f" /> | Series PSD (Power Spectral Density)
 
 ****
 ## File
