@@ -21,6 +21,7 @@ Based on:
  * shapely
  * openpyxl
  * PyQt
+ * Pyleoclim
 
 Conception and developments: Patrick Brockmann LSCE/CEA - IPSL
 
@@ -38,9 +39,10 @@ We encourage you to actively contribute to the development or the documentation.
 
 The application can be launched from a command line or via a shortcut (see installation procedure)  
 The window that appears is organized as follows:  
-<img src="https://github.com/user-attachments/assets/a53cf22b-d263-497d-9adf-1ab7e7a7e735" width=800 />
+<img width="800" src="https://github.com/user-attachments/assets/25366b8b-dfb1-4907-8e09-eb973754da02" />
 
-It features the menus File, Edit, Create, Process, Help, and About.  
+
+It features the menus File, Edit, Create, Display, Process, Settings, Help, and About.  
 
 You can double-click an item in the Name, X, or Y column to add or modify its value.  
 When you hover over the ID, a tooltip appears showing the history and the comment.
@@ -48,7 +50,7 @@ When you hover over the ID, a tooltip appears showing the history and the commen
 Icon | Description
 -- | --
 <img src="https://github.com/user-attachments/assets/2f225045-633f-4648-a589-04eb6ba3d09e" width=20 /> | Serie
-<img src="https://github.com/user-attachments/assets/96227677-c475-4aa7-8e77-9e8c6175079e" width=20 /> | Serie with duplicated index points (X)
+<img src="https://github.com/user-attachments/assets/96227677-c475-4aa7-8e77-9e8c6175079e" width=20 /> | Serie with replicated index points (X)
 <img src="https://github.com/user-attachments/assets/1a6ec6ec-067b-439d-b3a7-2e610b40a57e" width=20 /> | Filter
 <img src="https://github.com/user-attachments/assets/be50f3aa-019c-4ac4-ba18-2a92d135f21e" width=20 /> | Sample
 <img src="https://github.com/user-attachments/assets/5716d142-ac51-4763-8f39-05acc05889f9" width=20 /> | Interpolate
