@@ -107,18 +107,32 @@ Simply type Ctrl+D to get a Display. Press 'Q' to close the window.
 The interactions available through the Display commands, and more generally in plots, include:
 
 | Interaction           | Area             | Action / Shortcut       |
-|-----------------------|------------------|--------------------------|
+|-----------------------|------------------|-------------------------|
 | Zoom                  | Axis & Plot      | Mouse scroll (up/down)  |
 | Pan                   | Axis & Plot      | Click + drag            |
-| Reset view (auto range) | Axis & Plot   | Press **A**             |
+| Autoscale global      | Axis & Plot      | Press **A**             |
+| Autoscale local       | Axis             | Press **a**             |
 
-From the main window of the application, you can control the color of the curves.
+Curve colors can be modified from the main window.
+Already opened plots are not updated; they must be closed and redrawn to reflect the changes.
 
-<img width="600" src="https://github.com/user-attachments/assets/93253eaf-6364-4398-a03b-64c025ebd064" />
-shows the contextual menu on the plot.
+Different contextual menus are available depending on where you click within the plot area.
 
+When clicking directly on the plot, the following menu is displayed:
 
+<img width="600" src="https://github.com/user-attachments/assets/134db652-5496-47f9-aaa8-1926a637560f" />
 
+When clicking on the horizontal axis, a dedicated menu appears:
+
+<img width="600" src="https://github.com/user-attachments/assets/0e780c1e-122c-4064-bada-5d88348a7a09" />
+
+Logarithmic transformations are automatically disabled when the data are not compatible (e.g., non-positive values).
+
+When clicking on the vertical axis, a similar contextual menu is available:
+
+<img width="600" src="https://github.com/user-attachments/assets/906b0961-93bf-40d6-9118-c37f0e965d71" />
+
+Logarithmic transformations are also disabled when not applicable.
 
 #### Single
 
@@ -135,7 +149,7 @@ In Display Single mode, in addition to the visible plot in the Plot tab, you hav
 
 The Data tab shows the series values in a two-column table: X and Y.
 Missing values are displayed as nan in orange, and duplicate values (same X values) are highlighted in yellow.  
-<img src="https://github.com/user-attachments/assets/662c88d9-0756-4a0a-9d04-e63b0a1e5056" width=600 />
+<img width="600" src="https://github.com/user-attachments/assets/5a2fa83c-448b-40c4-9dc8-919ff292ee02" />
 
 If needed, you can copy the serie values using Ctrl+C (or Cmd+C on Mac) to the clipboard for pasting into a spreadsheet.
 
