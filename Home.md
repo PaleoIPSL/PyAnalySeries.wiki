@@ -216,8 +216,9 @@ When importing pointers, missing values are not allowed.
 
 An optional **Drop missing values** setting allows you to exclude any rows where values are missing. When enabled, indices associated with missing values are not imported.
 
-During import, X values (index) do not need to be ordered. However, plots will always display the series using an increasing index.
+The import process automatically detects commas used as decimal separators and converts them to dots to match the numerical format used in the application.
 
+During import, X values (index) do not need to be ordered. However, plots will always display the series using an increasing index.
 
 ### Random serie
 <img src="https://github.com/user-attachments/assets/45f4cbe1-7982-448c-b1c2-7061390e3d8e" width=800 />
