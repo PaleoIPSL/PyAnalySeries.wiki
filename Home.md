@@ -100,7 +100,7 @@ Note, that you can also add a comment using Display and the Info tab.
 
 ### Display
 
-Each row represents a series, a filter, a sampling, or an interpolation.
+Each row represents a series, a filter, a sampling, a power spectrum density (PSD), or an interpolation.
 Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes.  
 Simply type Ctrl+D to get a Display. Press 'Q' to close the window.
 
@@ -112,8 +112,13 @@ The interactions available through the Display commands, and more generally in p
 | Pan                   | Axis & Plot      | Click + drag            |
 | Reset view (auto range) | Axis & Plot   | Press **A**             |
 
-From the main window of the application, you can control the color of the curves and the orientation of the vertical axis.  
-Windows displaying plots with modified series will be redrawn, taking into account the new parameters (color, vertical axis orientation).
+From the main window of the application, you can control the color of the curves.
+
+<img width="600" src="https://github.com/user-attachments/assets/93253eaf-6364-4398-a03b-64c025ebd064" />
+shows the contextual menu on the plot.
+
+
+
 
 #### Single
 
