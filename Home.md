@@ -195,26 +195,29 @@ When the 'Shared horizontal axis' option is enabled, plots can be grouped so tha
 <img src="https://github.com/user-attachments/assets/96ebb602-e891-4503-b0c6-ed3b22722408" width=400 />
 
 ### Import data
-<img src="https://github.com/user-attachments/assets/754edd0d-a050-4396-a08e-5406a1c748b9" width=600 />
-
+<img width="800" src="https://github.com/user-attachments/assets/61bb9fed-f3e0-4f62-b577-234ac6c1b0a1" />
 
 Use this menu to open a window for importing series or pointers for interpolation.
-1. Copy the columns including the column names from a spreadsheet using the clipboard with a Ctrl+C.
-1. Press Ctrl+V to paste them into the window.
-1. If you intent to import pointers, you can reorganize the columns using drag and drop if needed.
-1. To start over, simply paste new data — there's no need to delete the previous content.
+
+Copy the columns, including column names, from a spreadsheet using Ctrl+C, then press Ctrl+V to paste them into the window.  
+If you intend to import pointers, you can reorganize the columns using drag and drop if needed, or switch their order directly.
+
+To start over, simply paste new data — there is no need to delete the previous content.
 
 Multiple formats are supported:
 
-Type | Accepted Column Formats
--- | --
-Pointers | Distorted, Reference
-Series | X, Y or X, Y1, Y2, ...
+| Type     | Accepted Column Formats              |
+|----------|-------------------------------------|
+| Pointers | Distorted, Reference                |
+| Series   | X, Y or X, Y1, Y2, ...              |
 
 When importing series, missing values are allowed for Y but not for the X index.  
 When importing pointers, missing values are not allowed.
 
-During import, the X values (index) do not need to be ordered. However, plots will always display the series using an increasing index.
+An optional **Drop missing values** setting allows you to exclude any rows where values are missing. When enabled, indices associated with missing values are not imported.
+
+During import, X values (index) do not need to be ordered. However, plots will always display the series using an increasing index.
+
 
 ### Random serie
 <img src="https://github.com/user-attachments/assets/45f4cbe1-7982-448c-b1c2-7061390e3d8e" width=800 />
