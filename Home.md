@@ -154,7 +154,7 @@ Missing values are displayed as nan in orange, and duplicate values (same X valu
 If needed, you can copy the serie values using Ctrl+C (or Cmd+C on Mac) to the clipboard for pasting into a spreadsheet.
 
 The Stats tab provides statistical information about the series.  
-<img src="https://github.com/user-attachments/assets/ad316b20-5eac-4dff-b014-436ac32ba184" width=600 />
+<img width="800" src="https://github.com/user-attachments/assets/9c7b0079-7ab6-4d54-ad0f-37b6a04fa176" />
 
 From the Info tab, you can read the history and write some text as comment.
 
@@ -185,9 +185,10 @@ You can also control the visibility of each series by clicking on its name in th
 | Display Stacked  | Ctrl + T               | ⌘ (Cmd) + T            |
 
 In this mode, the series are displayed one above the other.  
-The horizontal axis can be linked or kept independent using the 'Shared horizontal axis' option.
+When the 'Shared horizontal axis' option is enabled, plots can be grouped so that their horizontal axes are linked. Each plot can be assigned to a group (a, b, c, …), and all plots within the same group share the same X-axis limits and interactions (zoom, pan). By default, plots with identical X-axis names are automatically assigned to the same group, but this assignment can be manually adjusted through the interface. This allows flexible synchronization: some plots can be linked together while others remain independent.
 
-<img src="https://github.com/user-attachments/assets/fdbb96a1-ed5e-4a4c-925e-721cc634aea3" width=800 />
+<img width="800" src="https://github.com/user-attachments/assets/2f1923ab-33d3-43e5-86c7-5d6f0a642f14" />
+
 
 ****
 ## Create
