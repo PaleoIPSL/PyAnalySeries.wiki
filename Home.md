@@ -195,7 +195,7 @@ When the 'Shared horizontal axis' option is enabled, plots can be grouped so tha
 <img src="https://github.com/user-attachments/assets/96ebb602-e891-4503-b0c6-ed3b22722408" width=400 />
 
 ### Import data
-<img width="800" src="https://github.com/user-attachments/assets/61bb9fed-f3e0-4f62-b577-234ac6c1b0a1" />
+<img width="600" src="https://github.com/user-attachments/assets/61bb9fed-f3e0-4f62-b577-234ac6c1b0a1" />
 
 Use this menu to open a window for importing series or pointers for interpolation.
 
