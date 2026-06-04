@@ -186,7 +186,7 @@ You can also control the visibility of each series by clicking on its name in th
 
 | Action           | Windows/Linux Shortcut | macOS Shortcut         |
 |------------------|------------------------|------------------------|
-| Display Stacked  | Ctrl + T               | ⌘ (Cmd) + T            |
+| Display Stacked  | Ctrl + K               | ⌘ (Cmd) + K            |
 
 In this mode, the series are displayed one above the other.  
 When the 'Shared horizontal axis' option is enabled, plots can be grouped so that their horizontal axes are linked. Each plot can be assigned to a group (a, b, c, …), and all plots within the same group share the same X-axis limits and interactions (zoom, pan). By default, plots with identical X-axis names are automatically assigned to the same group, but this assignment can be manually adjusted through the interface. This allows flexible synchronization: some plots can be linked together while others remain independent.
