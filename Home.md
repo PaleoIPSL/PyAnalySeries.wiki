@@ -100,11 +100,15 @@ Note, that you can also add a comment using Display and the Info tab.
 
 ### Display
 
-Each row represents a series, a filter, a sampling, a power spectrum density (PSD), or an interpolation.
-Each of these objects can be displayed individually, and series can also be viewed in multiple panels using the Stacked or Together display modes.  
-Simply type Ctrl+D to get a Display. Press 'Q' to close the window.
+Each row represents a series, a filter, a sampling, a power spectrum density (PSD), or an interpolation. 
 
-The interactions available through the Display commands, and more generally in plots, include:
+Any item can be displayed individually using Single Display (Ctrl+D). 
+
+Series and PSDs can also be displayed in Together (Ctrl+T) or Stacked (Ctrl+K) views, which require multiple selected items. Multiple items can be selected using Shift-click for a contiguous selection or Ctrl-click for individual non-contiguous items. 
+
+Any display window can be closed using the standard Ctrl+W shortcut.
+
+The interactions when display a Series are available from context menu and following shortcuts:
 
 | Interaction           | Area             | Action / Shortcut       |
 |-----------------------|------------------|-------------------------|
