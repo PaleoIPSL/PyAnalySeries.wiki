@@ -239,7 +239,7 @@ The code behind these features is based on the work and original code developed 
 
 ****
 ## Process
-<img src="https://github.com/user-attachments/assets/769a0144-8098-4ddb-a448-e90700be2db1" width=400 />
+<img alt="image" src="https://github.com/user-attachments/assets/c5edae2c-c0f0-428a-8062-7ae81745c483" width=400 />
 
 --- 
 ### X-Domain Filter / Smoothing Average
