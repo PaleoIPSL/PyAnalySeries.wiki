@@ -241,6 +241,7 @@ The code behind these features is based on the work and original code developed 
 ## Process
 <img src="https://github.com/user-attachments/assets/769a0144-8098-4ddb-a448-e90700be2db1" width=400 />
 
+
 ### Filter smoothing average
 <img src="https://github.com/user-attachments/assets/bb91be40-8d7e-4b8d-af44-f0d479099270" width=800 />
 
@@ -337,6 +338,60 @@ The transformed series will appear below the original ones.
 
 <img src="https://github.com/user-attachments/assets/f740b599-10d4-443c-8130-197f3c222e73" width=800 />
 
+### Spectral Estimation / Power Spectrum (PSD)
+
+A time series can be viewed as an observation of an underlying process that contains variability at different time scales. 
+Spectral analysis aims to quantify how the variance of the signal is distributed across frequencies (or periods).
+
+The true spectrum of the underlying process is generally unknown and cannot be observed directly. Instead, it must be estimated from a finite set of observations. Methods such as the Periodogram, Welch, MTM, Lomb–Scargle, and WWZ are therefore spectral estimators: they provide different approximations of the underlying power spectrum.
+
+The result of a spectral estimation is a Power Spectral Density (PSD), which describes the contribution of each frequency (or period) to the total variance of the signal. Peaks in the PSD indicate dominant periodicities present in the time series.
+
+#### Periodogram vs Spectral Estimator
+
+The periodogram is the simplest spectral estimator. It is computed directly from the Fourier transform of the series and provides a first estimate of the power spectrum.
+
+However, the periodogram has a relatively high variance: spectral peaks may fluctuate substantially from one realization of the same process to another.
+
+Methods such as Welch and MTM were developed to improve the statistical properties of the periodogram by reducing variance and spectral leakage. Similarly, Lomb–Scargle extends spectral estimation to unevenly sampled series, while WWZ allows the investigation of time-varying periodicities.
+
+#### Spectral Estimator Decision Tree
+The diagram below summarizes the recommended spectral estimator according to the sampling characteristics of the time series. It also indicates the preprocessing operations automatically performed before spectral estimation.
+
+```mermaid
+flowchart LR
+
+    A[Time series] --> B{Sampling regular?}
+
+    B -->|Yes| C{Objective?}
+
+    C -->|Quick PSD| P[Periodogram]
+    C -->|Reduce variance| W[Welch]
+    C -->|Best peak detection| M[MTM]
+
+    B -->|No| D{Objective?}
+
+    D -->|Average spectrum| L[Lomb-Scargle]
+    D -->|Time-frequency analysis| WWZ[WWZ]
+
+    P --> P1["Preprocessing:
+    standardize()
+    interp()"]
+
+    W --> W1["Preprocessing:
+    standardize()
+    interp()"]
+
+    M --> M1["Preprocessing:
+    standardize()
+    interp()"]
+
+    L --> L1["Preprocessing:
+    standardize()"]
+
+    WWZ --> WWZ1["Preprocessing:
+    standardize()"]
+```
 
 ****
 ## Help
