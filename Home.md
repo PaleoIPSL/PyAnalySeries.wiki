@@ -241,8 +241,8 @@ The code behind these features is based on the work and original code developed 
 ## Process
 <img src="https://github.com/user-attachments/assets/769a0144-8098-4ddb-a448-e90700be2db1" width=400 />
 
-
-### Filter smoothing average
+--- 
+### X-Domain Filter / Smoothing Average
 <img src="https://github.com/user-attachments/assets/bb91be40-8d7e-4b8d-af44-f0d479099270" width=800 />
 
 You can define a filter using a centered moving average, based on a convolution.  
@@ -260,6 +260,7 @@ Once you're satisfied:
 * You can save the filter and the filtered serie.  
 * The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Process menu.
 
+--- 
 ### Sampling
 <img src="https://github.com/user-attachments/assets/8372baaf-2348-4d9d-ba2c-0db13e04268a" width=600 />
 
@@ -283,6 +284,7 @@ When the **'Integration'** option is disabled, the time series is resampled by d
 
 When the **'Integration'** option is enabled, resampling is performed by averaging the values of the curve over intervals defined between midpoints of consecutive sampling points. The underlying curve is modeled as a continuous function using `scipy.interpolate.interp1d`, and numerical integration is performed on each interval using **fixed-point Gaussian quadrature** (`fixed_quad`). This technique yields smoothed values that reflect the area under the curve, making it more suitable for low-resolution sampling or analyses focused on cumulative or average behavior. The boundaries of each integration interval are visually indicated by dashed vertical lines on the plot.
 
+--- 
 ### Interpolation
 <img src="https://github.com/user-attachments/assets/c85fa54a-4132-4bd5-8076-87f0f0f34e9c" width=800 />
 
@@ -338,6 +340,7 @@ The transformed series will appear below the original ones.
 
 <img src="https://github.com/user-attachments/assets/f740b599-10d4-443c-8130-197f3c222e73" width=800 />
 
+---
 ### Spectral Estimation / Power Spectrum (PSD)
 
 A time series can be viewed as an observation of an underlying process that contains variability at different time scales. 
