@@ -4,7 +4,7 @@
 
 PyAnalySeries Reimagined: A Legacy Tool Reborn
 
-[![DOI](https://zenodo.org/badge/855161808.svg)](https://doi.org/10.5281/zenodo.15225020)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21240987.svg)](https://doi.org/10.5281/zenodo.21240987)
 
 **PyAnalySeries** is a Python application built on **matplotlib**, with a **PyQt-based graphical interface**, making it easily portable across platforms including **Linux**, **macOS**, and **Windows**.  
 It is designed as a modern continuation of the <a href="https://github.com/PaleoIPSL/AnalySeries" target="_blank">**AnalySeries**</a>, the original application on MacOS, aiming to reproduce its core functionalities within a more robust and portable Python environment.  
@@ -25,8 +25,9 @@ Based on:
 
 Conception and developments: Patrick Brockmann LSCE/CEA - IPSL
 
+![CeCILL License](https://img.shields.io/badge/license-CeCILL-blue)  
 This project is distributed under the **CeCILL v2.1** license.
-![CeCILL License](https://img.shields.io/badge/license-CeCILL-blue)
+
 
 ## Evolution
 
@@ -242,23 +243,19 @@ The code behind these features is based on the work and original code developed 
 <img alt="image" src="https://github.com/user-attachments/assets/c5edae2c-c0f0-428a-8062-7ae81745c483" width=400 />
 
 --- 
-### X-Domain Filter / Smoothing Average
-<img src="https://github.com/user-attachments/assets/bb91be40-8d7e-4b8d-af44-f0d479099270" width=800 />
+### Edit / Aggregate / Clean
 
-You can define a filter using a centered moving average, based on a convolution.  
-The moving average is calculated as:  
-$`\text{MA}_i = \frac{1}{N} \sum_{j=0}^{N-1} x_{i+j}`$
+<img src="https://github.com/user-attachments/assets/d86fd7e2-c82c-43b7-bfc8-2b7f47234288" width=600 />
 
-Where:
-$x_j$ is the original series value at position $j$,  
-$N$ is the window size (must be an odd number),  
-$\text{MA}_i$ is the filtered value at index $i$.
+Compute Edit / Aggregate / Clean is designed to clean and consolidate time series containing replicated measurements or missing values. The window combines manual data editing with configurable aggregation methods (mean, median, minimum, or maximum) and optional NaN handling. Changes are visualized in real time by overlaying the original and aggregated series, allowing users to immediately assess the impact of each operation before saving the aggregated result as a new series with full provenance information.
 
-Because the window size is odd, the result is centered: each output value is aligned with the center of the window.  
-You can adjust the window size to control how much smoothing is applied and immediately view the effect.  
-Once you're satisfied:
-* You can save the filter and the filtered serie.  
-* The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Process menu.
+--- 
+### Edit / Aggregate / Clean
+
+Compute Detrend is designed to isolate short- to medium-term variability by removing low-frequency trends from time series. The window provides direct access to several detrending techniques implemented in Pyleoclim, including constant, linear, Savitzky–Golay, and Empirical Mode Decomposition (EMD). Interactive visualization enables immediate comparison of the original and detrended signals, while configurable options such as mean preservation and the number of removed EMD modes offer fine control over the trend estimation. The resulting detrended series can then be saved as a new series, together with its complete processing history, ensuring full reproducibility.
+
+<img src="https://github.com/user-attachments/assets/44044630-9db8-47b9-8547-1fea5f2d0458" width=600 />
+
 
 --- 
 ### Sampling
@@ -339,6 +336,25 @@ To do this, select the series and the process to apply.
 The transformed series will appear below the original ones.
 
 <img src="https://github.com/user-attachments/assets/f740b599-10d4-443c-8130-197f3c222e73" width=800 />
+
+--- 
+### X-Domain Filter / Smoothing Average
+<img src="https://github.com/user-attachments/assets/bb91be40-8d7e-4b8d-af44-f0d479099270" width=800 />
+
+You can define a filter using a centered moving average, based on a convolution.  
+The moving average is calculated as:  
+$`\text{MA}_i = \frac{1}{N} \sum_{j=0}^{N-1} x_{i+j}`$
+
+Where:
+$x_j$ is the original series value at position $j$,  
+$N$ is the window size (must be an odd number),  
+$\text{MA}_i$ is the filtered value at index $i$.
+
+Because the window size is odd, the result is centered: each output value is aligned with the center of the window.  
+You can adjust the window size to control how much smoothing is applied and immediately view the effect.  
+Once you're satisfied:
+* You can save the filter and the filtered serie.  
+* The filter can be reapplied to other series using the "Apply Filter smoothing average" from the Process menu.
 
 ---
 ### Spectral Estimation / Power Spectrum (PSD)
