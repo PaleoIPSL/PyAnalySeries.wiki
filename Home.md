@@ -252,10 +252,9 @@ Compute Edit / Aggregate / Clean is designed to clean and consolidate time serie
 --- 
 ### Detrend
 
-Compute Detrend is designed to isolate short- to medium-term variability by removing low-frequency trends from time series. The window provides direct access to several detrending techniques implemented in Pyleoclim, including constant, linear, Savitzky–Golay, and Empirical Mode Decomposition (EMD). Interactive visualization enables immediate comparison of the original and detrended signals, while configurable options such as mean preservation and the number of removed EMD modes offer fine control over the trend estimation. The resulting detrended series can then be saved as a new series, together with its complete processing history, ensuring full reproducibility.
-
 <img src="https://github.com/user-attachments/assets/44044630-9db8-47b9-8547-1fea5f2d0458" width=600 />
 
+Compute Detrend is designed to isolate short- to medium-term variability by removing low-frequency trends from time series. The window provides direct access to several detrending techniques implemented in Pyleoclim, including constant, linear, Savitzky–Golay, and Empirical Mode Decomposition (EMD). Interactive visualization enables immediate comparison of the original and detrended signals, while configurable options such as mean preservation and the number of removed EMD modes offer fine control over the trend estimation. The resulting detrended series can then be saved as a new series, together with its complete processing history, ensuring full reproducibility.
 
 --- 
 ### Sampling
