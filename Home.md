@@ -250,7 +250,7 @@ The code behind these features is based on the work and original code developed 
 Compute Edit / Aggregate / Clean is designed to clean and consolidate time series containing replicated measurements or missing values. The window combines manual data editing with configurable aggregation methods (mean, median, minimum, or maximum) and optional NaN handling. Changes are visualized in real time by overlaying the original and aggregated series, allowing users to immediately assess the impact of each operation before saving the aggregated result as a new series with full provenance information.
 
 --- 
-### Edit / Aggregate / Clean
+### Detrend
 
 Compute Detrend is designed to isolate short- to medium-term variability by removing low-frequency trends from time series. The window provides direct access to several detrending techniques implemented in Pyleoclim, including constant, linear, Savitzky–Golay, and Empirical Mode Decomposition (EMD). Interactive visualization enables immediate comparison of the original and detrended signals, while configurable options such as mean preservation and the number of removed EMD modes offer fine control over the trend estimation. The resulting detrended series can then be saved as a new series, together with its complete processing history, ensuring full reproducibility.
 
