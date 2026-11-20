@@ -115,8 +115,8 @@ The interactions when display a Series are available from context menu and follo
 |-----------------------|------------------|-------------------------|
 | Zoom                  | Axis & Plot      | Mouse scroll (up/down)  |
 | Pan                   | Axis & Plot      | Click + drag            |
-| Autoscale global      | Axis & Plot      | Press **A**             |
-| Autoscale local       | Axis             | Press **a**             |
+| Autoscale global      | Axis & Plot      | Press **A** key         |
+| Autoscale local       | Axis             | Press **a** key         |
 
 Curve colors can be modified from the main window.
 Already opened plots are not updated; they must be closed and redrawn to reflect the changes.
