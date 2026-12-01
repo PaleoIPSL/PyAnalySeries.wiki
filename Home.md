@@ -322,6 +322,8 @@ The available interactions are listed in the table below  (also accessible from 
 | Press `z key`                                               | Display/Hide interpolated curve with distorded vertical range |
 | Press `Z key`                                               | Display/Hide interpolated curve with reference vertical range |                 
 
+As shown in the table above, z toggles the interpolated curve’s visibility, while Z first matches its Y-axis limits to those of the reference curve. If the interpolated curve is already visible, press Z twice to see it with matching limits. To restore its own vertical range, hover over the right Y-axis and press a.
+
 From the interpolation window (or Display INTERPOLATION window), you have access to two tabs: 'Pointers' and 'Pointers plot'.  
 The first tab displays the pointer coordinates (x, y) in a table spreadsheet format.  
 <img src="https://github.com/user-attachments/assets/7e2c0fc9-0d1f-4938-8d28-d9874ea43461" width=400 />
