@@ -331,6 +331,11 @@ The first tab displays the pointer coordinates (x, y) in a table spreadsheet for
 The second tab displays a plot of the pointers (x vs y) in blue, and the gradient (dy/dx) in orange.   
 <img src="https://github.com/user-attachments/assets/6b1e3b4f-c92a-456a-a588-bde16ed7064a" width=400 />
 
+#### Linked views
+Linked views let you see how the same interpolation affects several pairs of series. For example, you can align two proxy records to a common reference and see how moving a tie point changes both alignments.
+
+In Define Interpolation, select a reference series and a series to align, then click Add linked view. Each view keeps the selected pair and overlays both curves on the reference X axis, with a separate Y axis for each curve. Changes to the tie points or interpolation method update all open linked views while preserving each view’s zoom. Use Show pointers to display the tie points and Show secondary X axis to display the original X coordinates of the aligned series.
+
 ### Apply Filter, Sampling, Interpolation
 Once you have defined a FILTER, a SAMPLING, or an INTERPOLATION, you can reuse it to apply the same process to other series.  
 To do this, select the series and the process to apply.  
