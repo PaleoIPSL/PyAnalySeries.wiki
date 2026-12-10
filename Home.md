@@ -334,6 +334,9 @@ The second tab displays a plot of the pointers (x vs y) in blue, and the gradien
 #### Linked views
 Linked views let you see how the same interpolation affects several pairs of series. For example, you can align two proxy records to a common reference and see how moving a tie point changes both alignments.
 
+<img src="https://github.com/user-attachments/assets/2ffc4f81-5582-4e9a-b196-97fa899c6577" width=600 />
+
+
 In Define Interpolation, select a reference series and a series to align, then click Add linked view. Each view keeps the selected pair and overlays both curves on the reference X axis, with a separate Y axis for each curve. Changes to the tie points or interpolation method update all open linked views while preserving each view’s zoom. Use Show pointers to display the tie points and Show secondary X axis to display the original X coordinates of the aligned series.
 
 ### Apply Filter, Sampling, Interpolation
